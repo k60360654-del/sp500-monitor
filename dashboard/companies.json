@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "weights": {
     "insider_buy": 1.0,
     "insider_sell": -0.25,
@@ -511,7 +511,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "COO",
@@ -718,7 +718,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "URI",
@@ -2727,7 +2727,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BG",
@@ -3316,7 +3316,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ETN",
@@ -3585,7 +3585,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CRM",
@@ -5656,7 +5656,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CASY",
@@ -5803,7 +5803,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GL",
@@ -6050,7 +6050,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CF",
@@ -6165,7 +6165,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FFIV",
@@ -7460,7 +7460,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IFF",
@@ -10921,7 +10921,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "KR",
@@ -12337,7 +12337,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EG",
@@ -12632,7 +12632,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "NI",
@@ -14215,7 +14215,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AKAM",
@@ -14444,7 +14444,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ALB",
@@ -14653,7 +14653,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AMP",
@@ -14741,7 +14741,7 @@
       "ocf_12q_sum": 10466000000,
       "ni_12q_sum": 10178000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "COF",
@@ -15390,7 +15390,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CDW",
@@ -15879,7 +15879,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CRH",
@@ -16002,7 +16002,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CVS",
@@ -16311,7 +16311,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DXCM",
@@ -16752,7 +16752,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DG",
@@ -16901,7 +16901,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EIX",
@@ -17010,7 +17010,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EQT",
@@ -17098,7 +17098,7 @@
       "ocf_12q_sum": 12564590000,
       "ni_12q_sum": 4384852000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ESS",
@@ -17186,7 +17186,7 @@
       "ocf_12q_sum": 2968757000,
       "ni_12q_sum": 780701000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EXC",
@@ -17274,7 +17274,7 @@
       "ocf_12q_sum": 12584000000,
       "ni_12q_sum": 6312000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GM",
@@ -17437,7 +17437,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GILD",
@@ -18546,7 +18546,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "J",
@@ -25257,262 +25257,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
-    },
-    {
-      "ticker": "ARES",
-      "cik": 1176948,
-      "name": "Ares Management",
-      "composite_score": 2.75,
-      "insider_component": 2.75,
-      "share_count_component": -1.0,
-      "eightk_component": 0.0,
-      "late_filing_component": 0.0,
-      "governance_component": 0.0,
-      "thirteendg_component": 0.0,
-      "financials_component": 1.0,
-      "contributions": [
-        {
-          "category": "insider",
-          "label": "3 discretionary insider buys",
-          "weight": 3.0,
-          "detail": "across 3 filing(s)"
-        },
-        {
-          "category": "insider",
-          "label": "1 discretionary insider sell",
-          "weight": -0.25,
-          "detail": "across 1 filing(s)"
-        },
-        {
-          "category": "share_count",
-          "label": "Share count increased 1.81% QoQ (dilution)",
-          "weight": -1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "Dividend raise: latest quarter +9.3% vs prior 4q median",
-          "weight": 1.0,
-          "detail": ""
-        }
-      ],
-      "insider_buys_count": 3,
-      "insider_sells_count": 1,
-      "insider_buys_value": 5004138.0772,
-      "insider_sells_value": 20001588.040000003,
-      "insider_buys_filings": 3,
-      "insider_sells_filings": 1,
-      "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 0,
-      "raw_buys_count": 5,
-      "raw_sells_count": 1,
-      "de_minimis_buys_count": 0,
-      "de_minimis_sells_count": 0,
-      "capped_buys_count": 0,
-      "capped_sells_count": 0,
-      "cluster_buyers": 1,
-      "cluster_sellers": 1,
-      "share_count_pct_change": 1.8111356489069035,
-      "share_count_latest": 103332418.0,
-      "share_count_prior": 101494220.0,
-      "share_count_latest_period_end": "2019-04-29",
-      "share_count_prior_period_end": "2018-10-26",
-      "latest_buy_date": "2026-11-11",
-      "latest_sell_date": "2026-10-30",
-      "has_4_02": false,
-      "has_4_01": false,
-      "director_resignations_concerning": 0,
-      "buyback_announcements": 0,
-      "buyback_announcements_raw": 0,
-      "nt_filings_count": 0,
-      "say_on_pay_latest_pct": null,
-      "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": null,
-      "has_13d_accumulation": false,
-      "has_13g_accumulation": false,
-      "latest_13d_filer": null,
-      "latest_13g_filer": null,
-      "dps_yoy_change_pct": 20.51282051282051,
-      "dps_change_vs_baseline_pct": 9.311740890688258,
-      "dps_latest_quarter": 1.35,
-      "dps_prior_baseline": 1.235,
-      "dps_initiation": false,
-      "dps_cut": false,
-      "dps_split_suspected": false,
-      "dividends_paid_yoy_change_pct": 20.511049723756905,
-      "dividends_paid_change_vs_baseline_pct": 5.044394996651472,
-      "dividends_paid_ttm_latest": 95975000,
-      "gross_margin_yoy_change_bps": null,
-      "ocf_yoy_change_pct": 410.4208687282072,
-      "ocf_3yr_cagr_pct": null,
-      "ocf_ttm_3yr_ago": null,
-      "ocf_ni_conversion_3yr": null,
-      "ocf_12q_sum": null,
-      "ni_12q_sum": 1188141000,
-      "recent_transactions": [
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001104659-26-134821",
-          "transaction_code": "P",
-          "acquired_disposed": "A",
-          "shares": 200000.0,
-          "price": 20.5,
-          "value": 4100000.0,
-          "insider_name": "ARES MANAGEMENT LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": true,
-          "is_10b5_1": false,
-          "is_price_anomaly": true,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-16",
-          "filed_date": "2026-11-17",
-          "accession": "0001756898-26-000011",
-          "transaction_code": "G",
-          "acquired_disposed": "D",
-          "shares": 8000.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Jacobson Blair",
-          "officer_title": "Co-President",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-11",
-          "filed_date": "2026-11-16",
-          "accession": "0001104659-26-128661",
-          "transaction_code": "P",
-          "acquired_disposed": "A",
-          "shares": 13587.0,
-          "price": 28.7336,
-          "value": 390403.42319999996,
-          "insider_name": "ARES MANAGEMENT LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": true,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": true,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-10",
-          "filed_date": "2026-11-12",
-          "accession": "0001104659-26-126281",
-          "transaction_code": "P",
-          "acquired_disposed": "A",
-          "shares": 65579.0,
-          "price": 26.1444,
-          "value": 1714523.6076,
-          "insider_name": "ARES MANAGEMENT LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": true,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": true,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-09",
-          "filed_date": "2026-11-12",
-          "accession": "0001104659-26-126281",
-          "transaction_code": "P",
-          "acquired_disposed": "A",
-          "shares": 50000.0,
-          "price": 24.4221,
-          "value": 1221105.0,
-          "insider_name": "ARES MANAGEMENT LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": true,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": true,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-30",
-          "filed_date": "2026-11-03",
-          "accession": "0001104659-26-122284",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 484652.0,
-          "price": 41.27,
-          "value": 20001588.040000003,
-          "insider_name": "ARES CAPITAL MANAGEMENT II LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": true
-        },
-        {
-          "transaction_date": "2026-10-26",
-          "filed_date": "2026-10-27",
-          "accession": "0001104659-26-119177",
-          "transaction_code": "P",
-          "acquired_disposed": "A",
-          "shares": 20834.0,
-          "price": 24.0696,
-          "value": 501466.04640000005,
-          "insider_name": "ARES MANAGEMENT LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": true,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": true,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-23",
-          "filed_date": "2026-10-27",
-          "accession": "0001104659-26-119177",
-          "transaction_code": "P",
-          "acquired_disposed": "A",
-          "shares": 50000.0,
-          "price": 23.5328,
-          "value": 1176640.0,
-          "insider_name": "ARES MANAGEMENT LLC",
-          "officer_title": "",
-          "is_director": false,
-          "is_officer": false,
-          "is_ten_percent_owner": true,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": true,
-          "counted_as_sell": false
-        }
-      ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BA",
@@ -25867,7 +25612,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CSX",
@@ -26042,7 +25787,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DRI",
@@ -26317,7 +26062,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EXR",
@@ -26432,7 +26177,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FRT",
@@ -26727,7 +26472,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "JKHY",
@@ -31722,7 +31467,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CCL",
@@ -31857,7 +31602,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "COP",
@@ -32192,7 +31937,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ELV",
@@ -32647,7 +32392,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EQIX",
@@ -33442,7 +33187,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GDDY",
@@ -33831,7 +33576,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ILMN",
@@ -35501,7 +35246,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ADI",
@@ -36796,7 +36541,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ES",
@@ -36991,7 +36736,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FDX",
@@ -37826,7 +37571,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "LNT",
@@ -37908,7 +37653,7 @@
       "ocf_12q_sum": 2721900000,
       "ni_12q_sum": 2300000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AMZN",
@@ -39191,7 +38936,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AWK",
@@ -39273,7 +39018,7 @@
       "ocf_12q_sum": 2923493000,
       "ni_12q_sum": 3316000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "APA",
@@ -39530,7 +39275,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "T",
@@ -39953,7 +39698,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ADSK",
@@ -40035,7 +39780,7 @@
       "ocf_12q_sum": 4271700000,
       "ni_12q_sum": 3787000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BKR",
@@ -40238,7 +39983,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BIIB",
@@ -40401,7 +40146,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CAT",
@@ -40530,7 +40275,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CBOE",
@@ -40713,7 +40458,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CINF",
@@ -41428,7 +41173,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CSCO",
@@ -42723,7 +42468,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CMCSA",
@@ -43166,7 +42911,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CEG",
@@ -43248,7 +42993,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": 8359000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DAL",
@@ -43463,7 +43208,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "D",
@@ -43566,7 +43311,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DHI",
@@ -44827,7 +44572,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FIS",
@@ -45030,7 +44775,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GRMN",
@@ -45124,6 +44869,26 @@
       "ocf_12q_sum": 3080864000,
       "ni_12q_sum": 4347076000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-04",
+          "filed_date": "2026-12-04",
+          "accession": "0001193125-26-488725",
+          "transaction_code": "G",
+          "acquired_disposed": "D",
+          "shares": 6800.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "KAO MIN H",
+          "officer_title": "Executive Chairman",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-01",
           "filed_date": "2026-12-02",
@@ -45565,7 +45330,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GPN",
@@ -45647,7 +45412,7 @@
       "ocf_12q_sum": 4233503000,
       "ni_12q_sum": 1304693000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HIG",
@@ -45842,7 +45607,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HD",
@@ -46217,7 +45982,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "INTU",
@@ -56091,7 +55856,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "APD",
@@ -56560,7 +56325,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AEP",
@@ -56789,7 +56554,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ADP",
@@ -58050,7 +57815,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CDNS",
@@ -58919,7 +58684,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "C",
@@ -59388,7 +59153,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CCI",
@@ -59557,7 +59322,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ECL",
@@ -60192,7 +59957,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EOG",
@@ -60701,7 +60466,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EVRG",
@@ -61070,7 +60835,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HPE",
@@ -61479,7 +61244,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IBKR",
@@ -66723,7 +66488,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AMAT",
@@ -66904,7 +66669,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BAC",
@@ -68211,7 +67976,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CIEN",
@@ -69492,7 +69257,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HUM",
@@ -69661,7 +69426,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "L",
@@ -71871,7 +71636,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AXP",
@@ -72200,7 +71965,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "SCHW",
@@ -72589,7 +72354,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DUK",
@@ -72758,7 +72523,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EBAY",
@@ -74047,7 +73812,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FITB",
@@ -74796,7 +74561,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HCA",
@@ -75465,7 +75230,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "LYV",
@@ -78241,7 +78006,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AES",
@@ -78576,7 +78341,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AIG",
@@ -78785,7 +78550,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AMGN",
@@ -78962,7 +78727,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "APP",
@@ -79279,7 +79044,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AIZ",
@@ -79488,7 +79253,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ATO",
@@ -79897,7 +79662,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BALL",
@@ -80060,7 +79825,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "TECH",
@@ -80717,7 +80482,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BKNG",
@@ -81014,7 +80779,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BSX",
@@ -81211,7 +80976,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AVGO",
@@ -81668,7 +81433,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BXP",
@@ -81750,7 +81515,7 @@
       "ocf_12q_sum": 2568147000,
       "ni_12q_sum": 873048000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CPT",
@@ -81847,7 +81612,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CARR",
@@ -82064,7 +81829,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CNP",
@@ -82227,7 +81992,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CMG",
@@ -82404,7 +82169,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CI",
@@ -82501,7 +82266,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CLX",
@@ -83142,7 +82907,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CMS",
@@ -83230,7 +82995,7 @@
       "ocf_12q_sum": 8748000000,
       "ni_12q_sum": 2723000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CTSH",
@@ -84439,7 +84204,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CMI",
@@ -84756,7 +84521,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DLTR",
@@ -84953,7 +84718,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DTE",
@@ -85148,7 +84913,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EME",
@@ -85357,7 +85122,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EFX",
@@ -85686,7 +85451,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EXE",
@@ -85881,7 +85646,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FDS",
@@ -86110,7 +85875,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FAST",
@@ -86186,7 +85951,7 @@
       "ocf_12q_sum": 3962600000,
       "ni_12q_sum": 3865800000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FSLR",
@@ -86475,7 +86240,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FLEX",
@@ -86664,7 +86429,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IT",
@@ -87245,7 +87010,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HAS",
@@ -87462,7 +87227,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HSY",
@@ -88757,7 +88522,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HRL",
@@ -89066,7 +88831,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HWM",
@@ -89175,7 +88940,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IBM",
@@ -103424,7 +103189,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ABT",
@@ -103559,7 +103324,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AMD",
@@ -104854,7 +104619,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "APO",
@@ -105117,7 +104882,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BLK",
@@ -105540,7 +105305,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FIX",
@@ -105687,7 +105452,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CPRT",
@@ -105870,7 +105635,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GLW",
@@ -105993,7 +105758,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "COST",
@@ -107282,7 +107047,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DVA",
@@ -107617,7 +107382,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DVN",
@@ -107792,7 +107557,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DOV",
@@ -108295,7 +108060,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EMR",
@@ -109578,7 +109343,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ETR",
@@ -110059,7 +109824,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DOC",
@@ -110442,7 +110207,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HBAN",
@@ -122335,7 +122100,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BE",
@@ -122698,7 +122463,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BR",
@@ -123533,7 +123298,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CB",
@@ -123942,7 +123707,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EXPE",
@@ -124577,7 +124342,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FERG",
@@ -125860,7 +125625,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FTV",
@@ -126149,7 +125914,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FOXA",
@@ -126512,7 +126277,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FOX",
@@ -126875,7 +126640,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GIS",
@@ -127378,7 +127143,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "MGM",
@@ -130023,7 +129788,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GD",
@@ -130718,7 +130483,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "LIN",
@@ -134970,7 +134735,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ADM",
@@ -135131,7 +134896,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "XYZ",
@@ -136221,7 +135986,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CHRW",
@@ -136324,7 +136089,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CRL",
@@ -136794,7 +136559,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ED",
@@ -136917,7 +136682,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DECK",
@@ -137180,7 +136945,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DLR",
@@ -137283,7 +137048,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "XOM",
@@ -137371,7 +137136,7 @@
       "ocf_12q_sum": 140898000000,
       "ni_12q_sum": 118486000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FDXF",
@@ -137440,7 +137205,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": null,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "F",
@@ -137750,7 +137515,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FTNT",
@@ -138813,7 +138578,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FCX",
@@ -138943,7 +138708,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GEHC",
@@ -139186,7 +138951,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GS",
@@ -139689,7 +139454,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HSIC",
@@ -139832,7 +139597,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IEX",
@@ -148381,7 +148146,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ARE",
@@ -148876,7 +148641,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GOOGL",
@@ -150165,7 +149930,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GOOG",
@@ -151454,7 +151219,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "COR",
@@ -152283,7 +152048,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CPAY",
@@ -152592,7 +152357,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CSGP",
@@ -152727,7 +152492,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HST",
@@ -152950,7 +152715,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IQV",
@@ -161405,7 +161170,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ALLE",
@@ -161554,7 +161319,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ACGL",
@@ -161855,7 +161620,316 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
+    },
+    {
+      "ticker": "ARES",
+      "cik": 1176948,
+      "name": "Ares Management",
+      "composite_score": -0.5,
+      "insider_component": -0.5,
+      "share_count_component": -1.0,
+      "eightk_component": 0.0,
+      "late_filing_component": 0.0,
+      "governance_component": 0.0,
+      "thirteendg_component": 0.0,
+      "financials_component": 1.0,
+      "contributions": [
+        {
+          "category": "insider",
+          "label": "2 discretionary insider sells",
+          "weight": -0.5,
+          "detail": "across 2 filing(s)"
+        },
+        {
+          "category": "share_count",
+          "label": "Share count increased 1.81% QoQ (dilution)",
+          "weight": -1.0,
+          "detail": ""
+        },
+        {
+          "category": "financial",
+          "label": "Dividend raise: latest quarter +9.3% vs prior 4q median",
+          "weight": 1.0,
+          "detail": ""
+        }
+      ],
+      "insider_buys_count": 0,
+      "insider_sells_count": 2,
+      "insider_buys_value": 0,
+      "insider_sells_value": 25520861.400000002,
+      "insider_buys_filings": 0,
+      "insider_sells_filings": 2,
+      "excluded_10b5_buys_count": 0,
+      "excluded_10b5_sells_count": 0,
+      "raw_buys_count": 0,
+      "raw_sells_count": 4,
+      "de_minimis_buys_count": 0,
+      "de_minimis_sells_count": 0,
+      "capped_buys_count": 0,
+      "capped_sells_count": 0,
+      "cluster_buyers": 0,
+      "cluster_sellers": 2,
+      "share_count_pct_change": 1.8111356489069035,
+      "share_count_latest": 103332418.0,
+      "share_count_prior": 101494220.0,
+      "share_count_latest_period_end": "2019-04-29",
+      "share_count_prior_period_end": "2018-10-26",
+      "latest_buy_date": null,
+      "latest_sell_date": "2026-12-02",
+      "has_4_02": false,
+      "has_4_01": false,
+      "director_resignations_concerning": 0,
+      "buyback_announcements": 0,
+      "buyback_announcements_raw": 0,
+      "nt_filings_count": 0,
+      "say_on_pay_latest_pct": null,
+      "auditor_ratification_latest_pct": null,
+      "director_max_withhold_latest_pct": null,
+      "has_13d_accumulation": false,
+      "has_13g_accumulation": false,
+      "latest_13d_filer": null,
+      "latest_13g_filer": null,
+      "dps_yoy_change_pct": 20.51282051282051,
+      "dps_change_vs_baseline_pct": 9.311740890688258,
+      "dps_latest_quarter": 1.35,
+      "dps_prior_baseline": 1.235,
+      "dps_initiation": false,
+      "dps_cut": false,
+      "dps_split_suspected": false,
+      "dividends_paid_yoy_change_pct": 20.511049723756905,
+      "dividends_paid_change_vs_baseline_pct": 5.044394996651472,
+      "dividends_paid_ttm_latest": 95975000,
+      "gross_margin_yoy_change_bps": null,
+      "ocf_yoy_change_pct": 410.4208687282072,
+      "ocf_3yr_cagr_pct": null,
+      "ocf_ttm_3yr_ago": null,
+      "ocf_ni_conversion_3yr": null,
+      "ocf_12q_sum": null,
+      "ni_12q_sum": 1188141000,
+      "recent_transactions": [
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001104659-26-134821",
+          "transaction_code": "P",
+          "acquired_disposed": "A",
+          "shares": 200000.0,
+          "price": 20.5,
+          "value": 4100000.0,
+          "insider_name": "ARES MANAGEMENT LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": true,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001779014-26-000011",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 26704.0,
+          "price": 137.5,
+          "value": 3671800.0,
+          "insider_name": "Sagati Aghili Naseem",
+          "officer_title": "General Counsel",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001779014-26-000011",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 8296.0,
+          "price": 138.66,
+          "value": 1150323.3599999999,
+          "insider_name": "Sagati Aghili Naseem",
+          "officer_title": "General Counsel",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001779014-26-000011",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 5000.0,
+          "price": 139.43,
+          "value": 697150.0,
+          "insider_name": "Sagati Aghili Naseem",
+          "officer_title": "General Counsel",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-16",
+          "filed_date": "2026-11-17",
+          "accession": "0001756898-26-000011",
+          "transaction_code": "G",
+          "acquired_disposed": "D",
+          "shares": 8000.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Jacobson Blair",
+          "officer_title": "Co-President",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-11",
+          "filed_date": "2026-11-16",
+          "accession": "0001104659-26-128661",
+          "transaction_code": "P",
+          "acquired_disposed": "A",
+          "shares": 13587.0,
+          "price": 28.7336,
+          "value": 390403.42319999996,
+          "insider_name": "ARES MANAGEMENT LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": true,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-10",
+          "filed_date": "2026-11-12",
+          "accession": "0001104659-26-126281",
+          "transaction_code": "P",
+          "acquired_disposed": "A",
+          "shares": 65579.0,
+          "price": 26.1444,
+          "value": 1714523.6076,
+          "insider_name": "ARES MANAGEMENT LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": true,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-09",
+          "filed_date": "2026-11-12",
+          "accession": "0001104659-26-126281",
+          "transaction_code": "P",
+          "acquired_disposed": "A",
+          "shares": 50000.0,
+          "price": 24.4221,
+          "value": 1221105.0,
+          "insider_name": "ARES MANAGEMENT LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": true,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-30",
+          "filed_date": "2026-11-03",
+          "accession": "0001104659-26-122284",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 484652.0,
+          "price": 41.27,
+          "value": 20001588.040000003,
+          "insider_name": "ARES CAPITAL MANAGEMENT II LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-10-26",
+          "filed_date": "2026-10-27",
+          "accession": "0001104659-26-119177",
+          "transaction_code": "P",
+          "acquired_disposed": "A",
+          "shares": 20834.0,
+          "price": 24.0696,
+          "value": 501466.04640000005,
+          "insider_name": "ARES MANAGEMENT LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": true,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-23",
+          "filed_date": "2026-10-27",
+          "accession": "0001104659-26-119177",
+          "transaction_code": "P",
+          "acquired_disposed": "A",
+          "shares": 50000.0,
+          "price": 23.5328,
+          "value": 1176640.0,
+          "insider_name": "ARES MANAGEMENT LLC",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": true,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        }
+      ],
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BRK-B",
@@ -163124,7 +163198,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DPZ",
@@ -163353,496 +163427,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
-    },
-    {
-      "ticker": "GEN",
-      "cik": 849399,
-      "name": "Gen Digital",
-      "composite_score": -0.5,
-      "insider_component": -0.5,
-      "share_count_component": 0.0,
-      "eightk_component": 0.0,
-      "late_filing_component": 0.0,
-      "governance_component": 0.0,
-      "thirteendg_component": 0.0,
-      "financials_component": 0.0,
-      "contributions": [
-        {
-          "category": "insider",
-          "label": "2 discretionary insider sells",
-          "weight": -0.5,
-          "detail": "across 2 filing(s)"
-        },
-        {
-          "category": "financial",
-          "label": "Gross margin compressed YoY (-249 bps)",
-          "weight": -1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "3-year OCF/NI conversion strong (1.13x)",
-          "weight": 1.0,
-          "detail": "cash flow exceeds reported earnings - conservative accounting"
-        }
-      ],
-      "insider_buys_count": 0,
-      "insider_sells_count": 2,
-      "insider_buys_value": 0,
-      "insider_sells_value": 3096630.5677,
-      "insider_buys_filings": 0,
-      "insider_sells_filings": 2,
-      "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 1,
-      "raw_buys_count": 0,
-      "raw_sells_count": 2,
-      "de_minimis_buys_count": 0,
-      "de_minimis_sells_count": 0,
-      "capped_buys_count": 0,
-      "capped_sells_count": 0,
-      "cluster_buyers": 0,
-      "cluster_sellers": 2,
-      "share_count_pct_change": -0.8872480885954107,
-      "share_count_latest": 593276080.0,
-      "share_count_prior": 598587032.0,
-      "share_count_latest_period_end": "2026-10-26",
-      "share_count_prior_period_end": "2026-08-04",
-      "latest_buy_date": null,
-      "latest_sell_date": "2026-11-18",
-      "has_4_02": false,
-      "has_4_01": false,
-      "director_resignations_concerning": 0,
-      "buyback_announcements": 0,
-      "buyback_announcements_raw": 0,
-      "nt_filings_count": 0,
-      "say_on_pay_latest_pct": null,
-      "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": 11.953053435930563,
-      "has_13d_accumulation": false,
-      "has_13g_accumulation": false,
-      "latest_13d_filer": null,
-      "latest_13g_filer": null,
-      "dps_yoy_change_pct": 0.0,
-      "dps_change_vs_baseline_pct": 0.0,
-      "dps_latest_quarter": 0.125,
-      "dps_prior_baseline": 0.125,
-      "dps_initiation": false,
-      "dps_cut": false,
-      "dps_split_suspected": false,
-      "dividends_paid_yoy_change_pct": 2.1806853582554515,
-      "dividends_paid_change_vs_baseline_pct": -1.2195121951219512,
-      "dividends_paid_ttm_latest": 328000000,
-      "gross_margin_yoy_change_bps": -249.0098393381868,
-      "ocf_yoy_change_pct": 37.70661157024794,
-      "ocf_3yr_cagr_pct": -2.7206793186627554,
-      "ocf_ttm_3yr_ago": 1448000000,
-      "ocf_ni_conversion_3yr": 1.1282660332541568,
-      "ocf_12q_sum": 2375000000,
-      "ni_12q_sum": 2105000000,
-      "recent_transactions": [
-        {
-          "transaction_date": "2026-11-18",
-          "filed_date": "2026-11-20",
-          "accession": "0000849399-26-000087",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 72341.0,
-          "price": 30.4697,
-          "value": 2204208.5677,
-          "insider_name": "DERSE NATALIE MARIE",
-          "officer_title": "CFO",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": true
-        },
-        {
-          "transaction_date": "2026-11-02",
-          "filed_date": "2026-11-04",
-          "accession": "0000849399-26-000085",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 30000.0,
-          "price": 29.7474,
-          "value": 892422.0,
-          "insider_name": "Witteveen Travis Michael",
-          "officer_title": "Head of Products and Portfolio",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": true
-        },
-        {
-          "transaction_date": "2026-10-06",
-          "filed_date": "2026-10-08",
-          "accession": "0000849399-26-000075",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 10966.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Hoskins Roche L Talbott",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-06",
-          "filed_date": "2026-10-08",
-          "accession": "0000849399-26-000075",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2030.0,
-          "price": 22.8,
-          "value": 46284.0,
-          "insider_name": "Hoskins Roche L Talbott",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000069",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Vlcek Ondrej",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000069",
-          "transaction_code": "F",
-          "acquired_disposed": "D",
-          "shares": 2647.0,
-          "price": 29.76,
-          "value": 78774.72,
-          "insider_name": "Vlcek Ondrej",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000068",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Smith Sherrese M",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000068",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 1680.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Smith Sherrese M",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000067",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "HEATH EMILY",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000066",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Denzel Nora",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000065",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Chrystal John C",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000064",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "BRANDT ERIC",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000064",
-          "transaction_code": "G",
-          "acquired_disposed": "D",
-          "shares": 8822.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "BRANDT ERIC",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000064",
-          "transaction_code": "G",
-          "acquired_disposed": "A",
-          "shares": 8822.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "BRANDT ERIC",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000063",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Baudis Pavel",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000063",
-          "transaction_code": "F",
-          "acquired_disposed": "D",
-          "shares": 2647.0,
-          "price": 29.76,
-          "value": 78774.72,
-          "insider_name": "Baudis Pavel",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000062",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 9072.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Barsamian Sue",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000062",
-          "transaction_code": "G",
-          "acquired_disposed": "D",
-          "shares": 8822.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Barsamian Sue",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-09",
-          "filed_date": "2026-09-11",
-          "accession": "0000849399-26-000062",
-          "transaction_code": "G",
-          "acquired_disposed": "A",
-          "shares": 8822.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Barsamian Sue",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-04",
-          "filed_date": "2026-09-09",
-          "accession": "0000849399-26-000050",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 28248.0,
-          "price": 30.673,
-          "value": 866450.904,
-          "insider_name": "KO BRYAN SEUK",
-          "officer_title": "COO, CLO and Secretary",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        }
-      ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "LII",
@@ -171524,6 +171109,515 @@
       "last_updated": "2026-12-05"
     },
     {
+      "ticker": "GEN",
+      "cik": 849399,
+      "name": "Gen Digital",
+      "composite_score": -0.75,
+      "insider_component": -0.75,
+      "share_count_component": 0.0,
+      "eightk_component": 0.0,
+      "late_filing_component": 0.0,
+      "governance_component": 0.0,
+      "thirteendg_component": 0.0,
+      "financials_component": 0.0,
+      "contributions": [
+        {
+          "category": "insider",
+          "label": "3 discretionary insider sells",
+          "weight": -0.75,
+          "detail": "across 3 filing(s)"
+        },
+        {
+          "category": "financial",
+          "label": "Gross margin compressed YoY (-249 bps)",
+          "weight": -1.0,
+          "detail": ""
+        },
+        {
+          "category": "financial",
+          "label": "3-year OCF/NI conversion strong (1.13x)",
+          "weight": 1.0,
+          "detail": "cash flow exceeds reported earnings - conservative accounting"
+        }
+      ],
+      "insider_buys_count": 0,
+      "insider_sells_count": 3,
+      "insider_buys_value": 0,
+      "insider_sells_value": 11046651.7677,
+      "insider_buys_filings": 0,
+      "insider_sells_filings": 3,
+      "excluded_10b5_buys_count": 0,
+      "excluded_10b5_sells_count": 1,
+      "raw_buys_count": 0,
+      "raw_sells_count": 3,
+      "de_minimis_buys_count": 0,
+      "de_minimis_sells_count": 0,
+      "capped_buys_count": 0,
+      "capped_sells_count": 0,
+      "cluster_buyers": 0,
+      "cluster_sellers": 3,
+      "share_count_pct_change": -0.8872480885954107,
+      "share_count_latest": 593276080.0,
+      "share_count_prior": 598587032.0,
+      "share_count_latest_period_end": "2026-10-26",
+      "share_count_prior_period_end": "2026-08-04",
+      "latest_buy_date": null,
+      "latest_sell_date": "2026-12-04",
+      "has_4_02": false,
+      "has_4_01": false,
+      "director_resignations_concerning": 0,
+      "buyback_announcements": 0,
+      "buyback_announcements_raw": 0,
+      "nt_filings_count": 0,
+      "say_on_pay_latest_pct": null,
+      "auditor_ratification_latest_pct": null,
+      "director_max_withhold_latest_pct": 11.953053435930563,
+      "has_13d_accumulation": false,
+      "has_13g_accumulation": false,
+      "latest_13d_filer": null,
+      "latest_13g_filer": null,
+      "dps_yoy_change_pct": 0.0,
+      "dps_change_vs_baseline_pct": 0.0,
+      "dps_latest_quarter": 0.125,
+      "dps_prior_baseline": 0.125,
+      "dps_initiation": false,
+      "dps_cut": false,
+      "dps_split_suspected": false,
+      "dividends_paid_yoy_change_pct": 2.1806853582554515,
+      "dividends_paid_change_vs_baseline_pct": -1.2195121951219512,
+      "dividends_paid_ttm_latest": 328000000,
+      "gross_margin_yoy_change_bps": -249.0098393381868,
+      "ocf_yoy_change_pct": 37.70661157024794,
+      "ocf_3yr_cagr_pct": -2.7206793186627554,
+      "ocf_ttm_3yr_ago": 1448000000,
+      "ocf_ni_conversion_3yr": 1.1282660332541568,
+      "ocf_12q_sum": 2375000000,
+      "ni_12q_sum": 2105000000,
+      "recent_transactions": [
+        {
+          "transaction_date": "2026-12-04",
+          "filed_date": "2026-12-04",
+          "accession": "0001911039-26-000004",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 247510.0,
+          "price": 32.12,
+          "value": 7950021.199999999,
+          "insider_name": "Vlcek Ondrej",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-18",
+          "filed_date": "2026-11-20",
+          "accession": "0000849399-26-000087",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 72341.0,
+          "price": 30.4697,
+          "value": 2204208.5677,
+          "insider_name": "DERSE NATALIE MARIE",
+          "officer_title": "CFO",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-02",
+          "filed_date": "2026-11-04",
+          "accession": "0000849399-26-000085",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 30000.0,
+          "price": 29.7474,
+          "value": 892422.0,
+          "insider_name": "Witteveen Travis Michael",
+          "officer_title": "Head of Products and Portfolio",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-10-06",
+          "filed_date": "2026-10-08",
+          "accession": "0000849399-26-000075",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 10966.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Hoskins Roche L Talbott",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-06",
+          "filed_date": "2026-10-08",
+          "accession": "0000849399-26-000075",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 2030.0,
+          "price": 22.8,
+          "value": 46284.0,
+          "insider_name": "Hoskins Roche L Talbott",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000069",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Vlcek Ondrej",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000069",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 2647.0,
+          "price": 29.76,
+          "value": 78774.72,
+          "insider_name": "Vlcek Ondrej",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000068",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Smith Sherrese M",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000068",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 1680.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Smith Sherrese M",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000067",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "HEATH EMILY",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000066",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Denzel Nora",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000065",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Chrystal John C",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000064",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "BRANDT ERIC",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000064",
+          "transaction_code": "G",
+          "acquired_disposed": "D",
+          "shares": 8822.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "BRANDT ERIC",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000064",
+          "transaction_code": "G",
+          "acquired_disposed": "A",
+          "shares": 8822.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "BRANDT ERIC",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000063",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Baudis Pavel",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000063",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 2647.0,
+          "price": 29.76,
+          "value": 78774.72,
+          "insider_name": "Baudis Pavel",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000062",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 9072.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Barsamian Sue",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000062",
+          "transaction_code": "G",
+          "acquired_disposed": "D",
+          "shares": 8822.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Barsamian Sue",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-09",
+          "filed_date": "2026-09-11",
+          "accession": "0000849399-26-000062",
+          "transaction_code": "G",
+          "acquired_disposed": "A",
+          "shares": 8822.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Barsamian Sue",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-04",
+          "filed_date": "2026-09-09",
+          "accession": "0000849399-26-000050",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 28248.0,
+          "price": 30.673,
+          "value": 866450.904,
+          "insider_name": "KO BRYAN SEUK",
+          "officer_title": "COO, CLO and Secretary",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        }
+      ],
+      "last_updated": "2026-12-05"
+    },
+    {
       "ticker": "NDAQ",
       "cik": 1120193,
       "name": "Nasdaq, Inc.",
@@ -175650,7 +175744,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BDX",
@@ -176287,7 +176381,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BF-B",
@@ -176375,7 +176469,7 @@
       "ocf_12q_sum": 1300600000,
       "ni_12q_sum": 2639000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CNC",
@@ -176630,7 +176724,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CVX",
@@ -176999,7 +177093,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CTAS",
@@ -177234,7 +177328,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DE",
@@ -177331,7 +177425,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EW",
@@ -177728,7 +177822,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ERIE",
@@ -177985,7 +178079,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FE",
@@ -178094,7 +178188,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GEV",
@@ -178277,7 +178371,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GNRC",
@@ -179112,7 +179206,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GPC",
@@ -179229,7 +179323,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HAL",
@@ -179338,7 +179432,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HLT",
@@ -180087,7 +180181,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HONA",
@@ -180210,7 +180304,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HPQ",
@@ -180505,7 +180599,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HUBB",
@@ -180620,7 +180714,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HII",
@@ -190551,7 +190645,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CL",
@@ -191588,7 +191682,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EXPD",
@@ -191691,7 +191785,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "IR",
@@ -195553,7 +195647,7 @@
       "insider_buys_filings": 0,
       "insider_sells_filings": 6,
       "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 718,
+      "excluded_10b5_sells_count": 748,
       "raw_buys_count": 0,
       "raw_sells_count": 15,
       "de_minimis_buys_count": 0,
@@ -195600,6 +195694,606 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": -34618000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000223",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 300.0,
+          "price": 277.99,
+          "value": 83397.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 100.0,
+          "price": 261.3,
+          "value": 26130.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 200.0,
+          "price": 264.87,
+          "value": 52974.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 300.0,
+          "price": 266.06,
+          "value": 79818.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 376.0,
+          "price": 267.18,
+          "value": 100459.68000000001,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 524.0,
+          "price": 268.03,
+          "value": 140447.71999999997,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 400.0,
+          "price": 269.1,
+          "value": 107640.00000000001,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 700.0,
+          "price": 270.4,
+          "value": 189279.99999999997,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1800.0,
+          "price": 271.46,
+          "value": 488627.99999999994,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1400.0,
+          "price": 272.63,
+          "value": 381682.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1300.0,
+          "price": 273.61,
+          "value": 355693.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1072.0,
+          "price": 274.62,
+          "value": 294392.64,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 628.0,
+          "price": 275.68,
+          "value": 173127.04,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 900.0,
+          "price": 277.06,
+          "value": 249354.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 244.0,
+          "price": 223.09,
+          "value": 54433.96,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 329.0,
+          "price": 224.65,
+          "value": 73909.85,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1068.0,
+          "price": 225.78,
+          "value": 241133.04,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 947.0,
+          "price": 226.53,
+          "value": 214523.91,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 905.0,
+          "price": 227.82,
+          "value": 206177.1,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1039.0,
+          "price": 228.47,
+          "value": 237380.33,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 512.0,
+          "price": 229.67,
+          "value": 117591.04,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 420.0,
+          "price": 230.5,
+          "value": 96810.0,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 512.0,
+          "price": 232.26,
+          "value": 118917.12,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 281.0,
+          "price": 232.92,
+          "value": 65450.52,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 306.0,
+          "price": 234.15,
+          "value": 71649.90000000001,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 437.0,
+          "price": 235.37,
+          "value": 102856.69,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1297.0,
+          "price": 236.54,
+          "value": 306792.38,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 575.0,
+          "price": 237.34,
+          "value": 136470.5,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 141.0,
+          "price": 238.39,
+          "value": 33612.99,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001778564-26-000222",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 987.0,
+          "price": 239.25,
+          "value": 236139.75,
+          "insider_name": "Kurtz George",
+          "officer_title": "PRESIDENT AND CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-01",
           "filed_date": "2026-12-02",
@@ -196199,609 +196893,9 @@
           "is_programmatic_buyer": false,
           "counted_as_buy": false,
           "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 864.0,
-          "price": 215.03,
-          "value": 185785.92,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1199.0,
-          "price": 215.91,
-          "value": 258876.09,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 650.0,
-          "price": 216.55,
-          "value": 140757.5,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 139.0,
-          "price": 195.68,
-          "value": 27199.52,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 510.0,
-          "price": 196.82,
-          "value": 100378.2,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1386.0,
-          "price": 197.86,
-          "value": 274233.96,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 864.0,
-          "price": 198.7,
-          "value": 171676.8,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 750.0,
-          "price": 199.79,
-          "value": 149842.5,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 830.0,
-          "price": 200.89,
-          "value": 166738.69999999998,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 560.0,
-          "price": 201.88,
-          "value": 113052.8,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 579.0,
-          "price": 202.92,
-          "value": 117490.68,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 732.0,
-          "price": 203.8,
-          "value": 149181.6,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 526.0,
-          "price": 204.85,
-          "value": 107751.09999999999,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 285.0,
-          "price": 205.88,
-          "value": 58675.799999999996,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 583.0,
-          "price": 206.85,
-          "value": 120593.55,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1040.0,
-          "price": 207.91,
-          "value": 216226.4,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 484.0,
-          "price": 208.93,
-          "value": 101122.12000000001,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-25",
-          "filed_date": "2026-11-30",
-          "accession": "0001778564-26-000217",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 732.0,
-          "price": 209.71,
-          "value": 153507.72,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 775.0,
-          "price": 208.92,
-          "value": 161913.0,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1733.0,
-          "price": 209.92,
-          "value": 363791.36,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 2558.0,
-          "price": 210.77,
-          "value": 539149.66,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1977.0,
-          "price": 211.82,
-          "value": 418768.14,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1363.0,
-          "price": 212.94,
-          "value": 290237.22,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1031.0,
-          "price": 213.94,
-          "value": 220572.13999999998,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 563.0,
-          "price": 214.68,
-          "value": 120864.84000000001,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 258.0,
-          "price": 201.22,
-          "value": 51914.76,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 253.0,
-          "price": 202.54,
-          "value": 51242.619999999995,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 710.0,
-          "price": 203.75,
-          "value": 144662.5,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1580.0,
-          "price": 204.59,
-          "value": 323252.2,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "filed_date": "2026-11-25",
-          "accession": "0001778564-26-000215",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1266.0,
-          "price": 205.44,
-          "value": 260087.04,
-          "insider_name": "Kurtz George",
-          "officer_title": "PRESIDENT AND CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "FANG",
@@ -197264,7 +197358,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DASH",
@@ -198541,7 +198635,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "P",
@@ -199818,7 +199912,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "GE",
@@ -200133,7 +200227,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "PG",
@@ -203770,7 +203864,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DDOG",
@@ -205047,7 +205141,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "KEYS",
@@ -208477,7 +208571,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BRO",
@@ -208606,7 +208700,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CAH",
@@ -208989,7 +209083,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CHD",
@@ -209446,7 +209540,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CFG",
@@ -209775,7 +209869,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "PODD",
@@ -215290,7 +215384,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "APH",
@@ -215737,7 +215831,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ANET",
@@ -215778,7 +215872,7 @@
       "insider_buys_filings": 0,
       "insider_sells_filings": 1,
       "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 185,
+      "excluded_10b5_sells_count": 190,
       "raw_buys_count": 0,
       "raw_sells_count": 1,
       "de_minimis_buys_count": 0,
@@ -215825,6 +215919,106 @@
       "ocf_12q_sum": 4516538000,
       "ni_12q_sum": 9876585000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001596532-26-000316",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 44272.0,
+          "price": 199.2351,
+          "value": 8820536.347199999,
+          "insider_name": "Ullal Jayshree",
+          "officer_title": "CEO and Chairperson",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001596532-26-000316",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 44272.0,
+          "price": 199.2351,
+          "value": 8820536.347199999,
+          "insider_name": "Ullal Jayshree",
+          "officer_title": "CEO and Chairperson",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001596532-26-000316",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 929.0,
+          "price": 199.2351,
+          "value": 185089.4079,
+          "insider_name": "Ullal Jayshree",
+          "officer_title": "CEO and Chairperson",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001596532-26-000316",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 929.0,
+          "price": 199.2351,
+          "value": 185089.4079,
+          "insider_name": "Ullal Jayshree",
+          "officer_title": "CEO and Chairperson",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0001596532-26-000316",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 210234.0,
+          "price": 199.2351,
+          "value": 41885992.013399996,
+          "insider_name": "Ullal Jayshree",
+          "officer_title": "CEO and Chairperson",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-01",
           "filed_date": "2026-12-03",
@@ -216924,109 +217118,9 @@
           "is_programmatic_buyer": false,
           "counted_as_buy": false,
           "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "filed_date": "2026-11-24",
-          "accession": "0001596532-26-000290",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 789.0,
-          "price": 171.0208,
-          "value": 134935.4112,
-          "insider_name": "Duda Kenneth",
-          "officer_title": "President and CTO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "filed_date": "2026-11-24",
-          "accession": "0001596532-26-000290",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 881.0,
-          "price": 172.1493,
-          "value": 151663.5333,
-          "insider_name": "Duda Kenneth",
-          "officer_title": "President and CTO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "filed_date": "2026-11-24",
-          "accession": "0001596532-26-000290",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 330.0,
-          "price": 173.1601,
-          "value": 57142.833,
-          "insider_name": "Duda Kenneth",
-          "officer_title": "President and CTO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "filed_date": "2026-11-24",
-          "accession": "0001596532-26-000290",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 352.0,
-          "price": 174.2682,
-          "value": 61342.4064,
-          "insider_name": "Duda Kenneth",
-          "officer_title": "President and CTO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "filed_date": "2026-11-24",
-          "accession": "0001596532-26-000290",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 688.0,
-          "price": 175.1122,
-          "value": 120477.1936,
-          "insider_name": "Duda Kenneth",
-          "officer_title": "President and CTO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": true,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "AJG",
@@ -217595,7 +217689,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CVNA",
@@ -218878,7 +218972,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CHTR",
@@ -219039,7 +219133,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "KO",
@@ -219534,7 +219628,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ORLY",
@@ -221107,7 +221201,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "EL",
@@ -222156,7 +222250,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BEN",
@@ -222665,7 +222759,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "HON",
@@ -222840,7 +222934,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "BBY",
@@ -223169,7 +223263,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "CME",
@@ -224470,7 +224564,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "STX",
@@ -226011,109 +226105,6 @@
       "last_updated": "2026-12-05"
     },
     {
-      "ticker": "AME",
-      "cik": 1037868,
-      "name": "Ametek",
-      "composite_score": -3.0,
-      "insider_component": 0.0,
-      "share_count_component": 0.0,
-      "eightk_component": -2.0,
-      "late_filing_component": 0.0,
-      "governance_component": 0.0,
-      "thirteendg_component": 0.0,
-      "financials_component": -1.0,
-      "contributions": [
-        {
-          "category": "8k",
-          "label": "Director resignation without 'no disagreement' language",
-          "weight": -2.0,
-          "detail": "filed 2026-11-06 / acc 0001037868-26-000199"
-        },
-        {
-          "category": "financial",
-          "label": "3-year OCF/NI conversion weak (0.75x)",
-          "weight": -1.0,
-          "detail": "reported earnings exceed cash flow - earnings quality red flag"
-        }
-      ],
-      "insider_buys_count": 0,
-      "insider_sells_count": 0,
-      "insider_buys_value": 0,
-      "insider_sells_value": 0,
-      "insider_buys_filings": 0,
-      "insider_sells_filings": 0,
-      "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 0,
-      "raw_buys_count": 0,
-      "raw_sells_count": 0,
-      "de_minimis_buys_count": 0,
-      "de_minimis_sells_count": 0,
-      "capped_buys_count": 0,
-      "capped_sells_count": 0,
-      "cluster_buyers": 0,
-      "cluster_sellers": 0,
-      "share_count_pct_change": 0.024755165334442657,
-      "share_count_latest": 229317998.0,
-      "share_count_prior": 229261244.0,
-      "share_count_latest_period_end": "2026-10-29",
-      "share_count_prior_period_end": "2026-07-28",
-      "latest_buy_date": null,
-      "latest_sell_date": null,
-      "has_4_02": false,
-      "has_4_01": false,
-      "director_resignations_concerning": 1,
-      "buyback_announcements": 0,
-      "buyback_announcements_raw": 0,
-      "nt_filings_count": 0,
-      "say_on_pay_latest_pct": null,
-      "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": null,
-      "has_13d_accumulation": false,
-      "has_13g_accumulation": false,
-      "latest_13d_filer": null,
-      "latest_13g_filer": null,
-      "dps_yoy_change_pct": null,
-      "dps_change_vs_baseline_pct": null,
-      "dps_latest_quarter": null,
-      "dps_prior_baseline": null,
-      "dps_initiation": false,
-      "dps_cut": false,
-      "dps_split_suspected": false,
-      "dividends_paid_yoy_change_pct": 59.8938388848959,
-      "dividends_paid_change_vs_baseline_pct": 27.371557680343166,
-      "dividends_paid_ttm_latest": 271407000,
-      "gross_margin_yoy_change_bps": null,
-      "ocf_yoy_change_pct": 74.84248344541157,
-      "ocf_3yr_cagr_pct": null,
-      "ocf_ttm_3yr_ago": null,
-      "ocf_ni_conversion_3yr": 0.7482126747923435,
-      "ocf_12q_sum": 3197326000,
-      "ni_12q_sum": 4273285000,
-      "recent_transactions": [
-        {
-          "transaction_date": "2026-11-24",
-          "filed_date": "2026-11-27",
-          "accession": "0001037868-26-000201",
-          "transaction_code": "M",
-          "acquired_disposed": "A",
-          "shares": 475.0,
-          "price": 138.46,
-          "value": 65768.5,
-          "insider_name": "Amodei Robert",
-          "officer_title": "Senior VP, Controller",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        }
-      ],
-      "last_updated": "2026-12-04"
-    },
-    {
       "ticker": "CBRE",
       "cik": 1138118,
       "name": "CBRE Group",
@@ -226254,7 +226245,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DELL",
@@ -227555,7 +227546,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "DOW",
@@ -227778,7 +227769,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "LHX",
@@ -229222,6 +229213,375 @@
       "last_updated": "2026-12-05"
     },
     {
+      "ticker": "AME",
+      "cik": 1037868,
+      "name": "Ametek",
+      "composite_score": -3.25,
+      "insider_component": -0.25,
+      "share_count_component": 0.0,
+      "eightk_component": -2.0,
+      "late_filing_component": 0.0,
+      "governance_component": 0.0,
+      "thirteendg_component": 0.0,
+      "financials_component": -1.0,
+      "contributions": [
+        {
+          "category": "insider",
+          "label": "1 discretionary insider sell",
+          "weight": -0.25,
+          "detail": "across 1 filing(s)"
+        },
+        {
+          "category": "8k",
+          "label": "Director resignation without 'no disagreement' language",
+          "weight": -2.0,
+          "detail": "filed 2026-11-06 / acc 0001037868-26-000199"
+        },
+        {
+          "category": "financial",
+          "label": "3-year OCF/NI conversion weak (0.75x)",
+          "weight": -1.0,
+          "detail": "reported earnings exceed cash flow - earnings quality red flag"
+        }
+      ],
+      "insider_buys_count": 0,
+      "insider_sells_count": 1,
+      "insider_buys_value": 0,
+      "insider_sells_value": 14832771.02,
+      "insider_buys_filings": 0,
+      "insider_sells_filings": 1,
+      "excluded_10b5_buys_count": 0,
+      "excluded_10b5_sells_count": 0,
+      "raw_buys_count": 0,
+      "raw_sells_count": 11,
+      "de_minimis_buys_count": 0,
+      "de_minimis_sells_count": 0,
+      "capped_buys_count": 0,
+      "capped_sells_count": 0,
+      "cluster_buyers": 0,
+      "cluster_sellers": 1,
+      "share_count_pct_change": 0.024755165334442657,
+      "share_count_latest": 229317998.0,
+      "share_count_prior": 229261244.0,
+      "share_count_latest_period_end": "2026-10-29",
+      "share_count_prior_period_end": "2026-07-28",
+      "latest_buy_date": null,
+      "latest_sell_date": "2026-12-03",
+      "has_4_02": false,
+      "has_4_01": false,
+      "director_resignations_concerning": 1,
+      "buyback_announcements": 0,
+      "buyback_announcements_raw": 0,
+      "nt_filings_count": 0,
+      "say_on_pay_latest_pct": null,
+      "auditor_ratification_latest_pct": null,
+      "director_max_withhold_latest_pct": null,
+      "has_13d_accumulation": false,
+      "has_13g_accumulation": false,
+      "latest_13d_filer": null,
+      "latest_13g_filer": null,
+      "dps_yoy_change_pct": null,
+      "dps_change_vs_baseline_pct": null,
+      "dps_latest_quarter": null,
+      "dps_prior_baseline": null,
+      "dps_initiation": false,
+      "dps_cut": false,
+      "dps_split_suspected": false,
+      "dividends_paid_yoy_change_pct": 59.8938388848959,
+      "dividends_paid_change_vs_baseline_pct": 27.371557680343166,
+      "dividends_paid_ttm_latest": 271407000,
+      "gross_margin_yoy_change_bps": null,
+      "ocf_yoy_change_pct": 74.84248344541157,
+      "ocf_3yr_cagr_pct": null,
+      "ocf_ttm_3yr_ago": null,
+      "ocf_ni_conversion_3yr": 0.7482126747923435,
+      "ocf_12q_sum": 3197326000,
+      "ni_12q_sum": 4273285000,
+      "recent_transactions": [
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 11080.0,
+          "price": 63.37,
+          "value": 702139.6,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 2425.0,
+          "price": 242.12,
+          "value": 587141.0,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 2210.0,
+          "price": 242.94,
+          "value": 536897.4,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 6195.0,
+          "price": 244.06,
+          "value": 1511951.7,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 250.0,
+          "price": 245.05,
+          "value": 61262.5,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 30000.0,
+          "price": 121.91,
+          "value": 3657300.0,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 9204.0,
+          "price": 243.53,
+          "value": 2241450.12,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 14325.0,
+          "price": 244.32,
+          "value": 3499884.0,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 6471.0,
+          "price": 244.76,
+          "value": 1583841.96,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 988.0,
+          "price": 242.14,
+          "value": 239234.31999999998,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 4346.0,
+          "price": 243.2,
+          "value": 1056947.2,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 9906.0,
+          "price": 244.04,
+          "value": 2417460.2399999998,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-03",
+          "filed_date": "2026-12-04",
+          "accession": "0001262305-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 4482.0,
+          "price": 244.69,
+          "value": 1096700.58,
+          "insider_name": "ZAPICO DAVID A",
+          "officer_title": "CHIEF EXECUTIVE OFFICER",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-24",
+          "filed_date": "2026-11-27",
+          "accession": "0001037868-26-000201",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 475.0,
+          "price": 138.46,
+          "value": 65768.5,
+          "insider_name": "Amodei Robert",
+          "officer_title": "Senior VP, Controller",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        }
+      ],
+      "last_updated": "2026-12-05"
+    },
+    {
       "ticker": "AXON",
       "cik": 1069183,
       "name": "Axon Enterprise",
@@ -229874,7 +230234,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "NVDA",
@@ -230884,7 +231244,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "ULTA",
@@ -231160,7 +231520,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "LYB",
@@ -233646,7 +234006,7 @@
       "ocf_12q_sum": 1008231000,
       "ni_12q_sum": 1269294000,
       "recent_transactions": [],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     },
     {
       "ticker": "COIN",
@@ -234195,7 +234555,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-05"
     }
   ],
   "universe_changes": {
