@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "weights": {
     "insider_buy": 1.0,
     "insider_sell": -0.25,
@@ -364,7 +364,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MO",
@@ -511,7 +511,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COO",
@@ -718,7 +718,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "URI",
@@ -885,7 +885,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RSG",
@@ -1426,7 +1426,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COHR",
@@ -2727,7 +2727,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BG",
@@ -3316,7 +3316,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ETN",
@@ -3585,7 +3585,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CRM",
@@ -4346,7 +4346,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WMB",
@@ -4581,7 +4581,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BX",
@@ -5656,154 +5656,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
-    },
-    {
-      "ticker": "CASY",
-      "cik": 726958,
-      "name": "Casey's",
-      "composite_score": 4.75,
-      "insider_component": -0.25,
-      "share_count_component": 0.0,
-      "eightk_component": 1.0,
-      "late_filing_component": 0.0,
-      "governance_component": 0.0,
-      "thirteendg_component": 0.0,
-      "financials_component": 4.0,
-      "contributions": [
-        {
-          "category": "insider",
-          "label": "1 discretionary insider sell",
-          "weight": -0.25,
-          "detail": "across 1 filing(s)"
-        },
-        {
-          "category": "8k",
-          "label": "1 buyback announcement",
-          "weight": 1.0,
-          "detail": "latest filed 2026-06-09"
-        },
-        {
-          "category": "financial",
-          "label": "Dividend raise: latest quarter +6.2% vs prior 4q median",
-          "weight": 1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "Gross margin expanded YoY (+247 bps)",
-          "weight": 1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "3-year OCF CAGR strong (+34.2%/yr)",
-          "weight": 1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "3-year OCF/NI conversion strong (1.48x)",
-          "weight": 1.0,
-          "detail": "cash flow exceeds reported earnings - conservative accounting"
-        }
-      ],
-      "insider_buys_count": 0,
-      "insider_sells_count": 1,
-      "insider_buys_value": 0,
-      "insider_sells_value": 2359590.0,
-      "insider_buys_filings": 0,
-      "insider_sells_filings": 1,
-      "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 0,
-      "raw_buys_count": 0,
-      "raw_sells_count": 2,
-      "de_minimis_buys_count": 0,
-      "de_minimis_sells_count": 0,
-      "capped_buys_count": 0,
-      "capped_sells_count": 0,
-      "cluster_buyers": 0,
-      "cluster_sellers": 1,
-      "share_count_pct_change": -0.12092177811844124,
-      "share_count_latest": 36960167.0,
-      "share_count_prior": 37004914.0,
-      "share_count_latest_period_end": "2026-09-02",
-      "share_count_prior_period_end": "2026-06-16",
-      "latest_buy_date": null,
-      "latest_sell_date": "2026-06-29",
-      "has_4_02": false,
-      "has_4_01": false,
-      "director_resignations_concerning": 0,
-      "buyback_announcements": 1,
-      "buyback_announcements_raw": 1,
-      "nt_filings_count": 0,
-      "say_on_pay_latest_pct": null,
-      "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": null,
-      "has_13d_accumulation": false,
-      "has_13g_accumulation": false,
-      "latest_13d_filer": null,
-      "latest_13g_filer": null,
-      "dps_yoy_change_pct": 14.383561643835616,
-      "dps_change_vs_baseline_pct": 6.1728395061728305,
-      "dps_latest_quarter": 0.43,
-      "dps_prior_baseline": 0.405,
-      "dps_initiation": false,
-      "dps_cut": false,
-      "dps_split_suspected": false,
-      "dividends_paid_yoy_change_pct": 52.63868408482004,
-      "dividends_paid_change_vs_baseline_pct": 41.22829255925973,
-      "dividends_paid_ttm_latest": 73494000,
-      "gross_margin_yoy_change_bps": 247.49139071231548,
-      "ocf_yoy_change_pct": 20.828517259663617,
-      "ocf_3yr_cagr_pct": 34.220132757753575,
-      "ocf_ttm_3yr_ago": 523980000,
-      "ocf_ni_conversion_3yr": 1.4792318601932393,
-      "ocf_12q_sum": 2849468000,
-      "ni_12q_sum": 1926316000,
-      "recent_transactions": [
-        {
-          "transaction_date": "2026-06-29",
-          "filed_date": "2026-11-04",
-          "accession": "0000726958-26-000087",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 1000.0,
-          "price": 799.83,
-          "value": 799830.0,
-          "insider_name": "Brennan Thomas P JR",
-          "officer_title": "Chief Merch. Officer",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": true
-        },
-        {
-          "transaction_date": "2026-06-29",
-          "filed_date": "2026-11-04",
-          "accession": "0000726958-26-000087",
-          "transaction_code": "S",
-          "acquired_disposed": "D",
-          "shares": 2000.0,
-          "price": 779.88,
-          "value": 1559760.0,
-          "insider_name": "Brennan Thomas P JR",
-          "officer_title": "Chief Merch. Officer",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": true
-        }
-      ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GL",
@@ -6050,7 +5903,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CF",
@@ -6165,7 +6018,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FFIV",
@@ -7460,7 +7313,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IFF",
@@ -7554,7 +7407,7 @@
       "ocf_12q_sum": 1106751000,
       "ni_12q_sum": 116000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LVS",
@@ -7642,7 +7495,7 @@
       "ocf_12q_sum": 7645768000,
       "ni_12q_sum": 4672000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LEN",
@@ -8837,7 +8690,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ROK",
@@ -9232,7 +9085,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TMUS",
@@ -9447,7 +9300,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "XYL",
@@ -9614,7 +9467,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ACN",
@@ -10921,7 +10774,148 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
+    },
+    {
+      "ticker": "CASY",
+      "cik": 726958,
+      "name": "Casey's",
+      "composite_score": 3.75,
+      "insider_component": -0.25,
+      "share_count_component": 0.0,
+      "eightk_component": 0.0,
+      "late_filing_component": 0.0,
+      "governance_component": 0.0,
+      "thirteendg_component": 0.0,
+      "financials_component": 4.0,
+      "contributions": [
+        {
+          "category": "insider",
+          "label": "1 discretionary insider sell",
+          "weight": -0.25,
+          "detail": "across 1 filing(s)"
+        },
+        {
+          "category": "financial",
+          "label": "Dividend raise: latest quarter +6.2% vs prior 4q median",
+          "weight": 1.0,
+          "detail": ""
+        },
+        {
+          "category": "financial",
+          "label": "Gross margin expanded YoY (+247 bps)",
+          "weight": 1.0,
+          "detail": ""
+        },
+        {
+          "category": "financial",
+          "label": "3-year OCF CAGR strong (+34.2%/yr)",
+          "weight": 1.0,
+          "detail": ""
+        },
+        {
+          "category": "financial",
+          "label": "3-year OCF/NI conversion strong (1.48x)",
+          "weight": 1.0,
+          "detail": "cash flow exceeds reported earnings - conservative accounting"
+        }
+      ],
+      "insider_buys_count": 0,
+      "insider_sells_count": 1,
+      "insider_buys_value": 0,
+      "insider_sells_value": 2359590.0,
+      "insider_buys_filings": 0,
+      "insider_sells_filings": 1,
+      "excluded_10b5_buys_count": 0,
+      "excluded_10b5_sells_count": 0,
+      "raw_buys_count": 0,
+      "raw_sells_count": 2,
+      "de_minimis_buys_count": 0,
+      "de_minimis_sells_count": 0,
+      "capped_buys_count": 0,
+      "capped_sells_count": 0,
+      "cluster_buyers": 0,
+      "cluster_sellers": 1,
+      "share_count_pct_change": -0.12092177811844124,
+      "share_count_latest": 36960167.0,
+      "share_count_prior": 37004914.0,
+      "share_count_latest_period_end": "2026-09-02",
+      "share_count_prior_period_end": "2026-06-16",
+      "latest_buy_date": null,
+      "latest_sell_date": "2026-06-29",
+      "has_4_02": false,
+      "has_4_01": false,
+      "director_resignations_concerning": 0,
+      "buyback_announcements": 0,
+      "buyback_announcements_raw": 0,
+      "nt_filings_count": 0,
+      "say_on_pay_latest_pct": null,
+      "auditor_ratification_latest_pct": null,
+      "director_max_withhold_latest_pct": null,
+      "has_13d_accumulation": false,
+      "has_13g_accumulation": false,
+      "latest_13d_filer": null,
+      "latest_13g_filer": null,
+      "dps_yoy_change_pct": 14.383561643835616,
+      "dps_change_vs_baseline_pct": 6.1728395061728305,
+      "dps_latest_quarter": 0.43,
+      "dps_prior_baseline": 0.405,
+      "dps_initiation": false,
+      "dps_cut": false,
+      "dps_split_suspected": false,
+      "dividends_paid_yoy_change_pct": 52.63868408482004,
+      "dividends_paid_change_vs_baseline_pct": 41.22829255925973,
+      "dividends_paid_ttm_latest": 73494000,
+      "gross_margin_yoy_change_bps": 247.49139071231548,
+      "ocf_yoy_change_pct": 20.828517259663617,
+      "ocf_3yr_cagr_pct": 34.220132757753575,
+      "ocf_ttm_3yr_ago": 523980000,
+      "ocf_ni_conversion_3yr": 1.4792318601932393,
+      "ocf_12q_sum": 2849468000,
+      "ni_12q_sum": 1926316000,
+      "recent_transactions": [
+        {
+          "transaction_date": "2026-06-29",
+          "filed_date": "2026-11-04",
+          "accession": "0000726958-26-000087",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1000.0,
+          "price": 799.83,
+          "value": 799830.0,
+          "insider_name": "Brennan Thomas P JR",
+          "officer_title": "Chief Merch. Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-06-29",
+          "filed_date": "2026-11-04",
+          "accession": "0000726958-26-000087",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 2000.0,
+          "price": 779.88,
+          "value": 1559760.0,
+          "insider_name": "Brennan Thomas P JR",
+          "officer_title": "Chief Merch. Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        }
+      ],
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KR",
@@ -11176,7 +11170,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AAPL",
@@ -12337,7 +12331,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EG",
@@ -12632,7 +12626,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NI",
@@ -12813,7 +12807,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VRSK",
@@ -13254,7 +13248,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AKAM",
@@ -13483,7 +13477,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ALB",
@@ -13692,7 +13686,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMP",
@@ -13780,7 +13774,7 @@
       "ocf_12q_sum": 10466000000,
       "ni_12q_sum": 10178000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COF",
@@ -14429,7 +14423,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CDW",
@@ -14918,7 +14912,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CRH",
@@ -15041,7 +15035,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CVS",
@@ -15350,7 +15344,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DXCM",
@@ -15791,7 +15785,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DG",
@@ -15940,7 +15934,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EIX",
@@ -16049,7 +16043,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EQT",
@@ -16137,7 +16131,7 @@
       "ocf_12q_sum": 12564590000,
       "ni_12q_sum": 4384852000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ESS",
@@ -16225,7 +16219,7 @@
       "ocf_12q_sum": 2968757000,
       "ni_12q_sum": 780701000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EXC",
@@ -16313,7 +16307,7 @@
       "ocf_12q_sum": 12584000000,
       "ni_12q_sum": 6312000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GM",
@@ -16476,7 +16470,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GILD",
@@ -17585,7 +17579,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "J",
@@ -18594,7 +18588,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KMI",
@@ -18843,7 +18837,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MCD",
@@ -18972,7 +18966,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DGX",
@@ -19681,7 +19675,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RVTY",
@@ -19830,7 +19824,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SRE",
@@ -19918,7 +19912,7 @@
       "ocf_12q_sum": 15907000000,
       "ni_12q_sum": 7800000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SWK",
@@ -20239,7 +20233,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SYF",
@@ -20962,7 +20956,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TRGP",
@@ -21071,7 +21065,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TEL",
@@ -21640,7 +21634,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TDG",
@@ -22923,7 +22917,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TRMB",
@@ -23212,7 +23206,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UNH",
@@ -23821,7 +23815,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMT",
@@ -24296,7 +24290,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BA",
@@ -24651,7 +24645,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CSX",
@@ -24826,7 +24820,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DRI",
@@ -25101,7 +25095,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EXR",
@@ -25216,7 +25210,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FRT",
@@ -25511,7 +25505,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "JKHY",
@@ -25846,7 +25840,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KIM",
@@ -25981,7 +25975,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PKG",
@@ -26096,7 +26090,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PH",
@@ -26511,7 +26505,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PAYX",
@@ -26946,7 +26940,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PTC",
@@ -27647,7 +27641,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SNDK",
@@ -28942,7 +28936,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "STLD",
@@ -29689,7 +29683,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UDR",
@@ -29804,7 +29798,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WST",
@@ -30151,7 +30145,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BMY",
@@ -30506,7 +30500,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CCL",
@@ -30641,7 +30635,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COP",
@@ -30976,7 +30970,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ELV",
@@ -31431,7 +31425,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EQIX",
@@ -32226,7 +32220,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GDDY",
@@ -32615,7 +32609,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ILMN",
@@ -33650,7 +33644,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ALL",
@@ -34285,7 +34279,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ADI",
@@ -35580,7 +35574,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ES",
@@ -35775,7 +35769,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FICO",
@@ -36730,7 +36724,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FDX",
@@ -37565,7 +37559,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LNT",
@@ -37647,7 +37641,7 @@
       "ocf_12q_sum": 2721900000,
       "ni_12q_sum": 2300000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMZN",
@@ -38930,7 +38924,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AWK",
@@ -39012,7 +39006,7 @@
       "ocf_12q_sum": 2923493000,
       "ni_12q_sum": 3316000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "APA",
@@ -39269,7 +39263,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "T",
@@ -39692,7 +39686,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ADSK",
@@ -39774,7 +39768,7 @@
       "ocf_12q_sum": 4271700000,
       "ni_12q_sum": 3787000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BKR",
@@ -39977,7 +39971,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BIIB",
@@ -40140,7 +40134,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CAT",
@@ -40269,7 +40263,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CBOE",
@@ -40452,7 +40446,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CINF",
@@ -41167,7 +41161,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CSCO",
@@ -42462,7 +42456,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CMCSA",
@@ -42905,7 +42899,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CEG",
@@ -42987,7 +42981,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": 8359000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DAL",
@@ -43202,7 +43196,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "D",
@@ -43305,7 +43299,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DHI",
@@ -44566,7 +44560,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FIS",
@@ -44769,7 +44763,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GRMN",
@@ -45324,7 +45318,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GPN",
@@ -45406,7 +45400,7 @@
       "ocf_12q_sum": 4233503000,
       "ni_12q_sum": 1304693000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HIG",
@@ -45601,7 +45595,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HD",
@@ -45976,7 +45970,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "INTU",
@@ -46691,7 +46685,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "JBHT",
@@ -47434,7 +47428,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LOW",
@@ -47617,7 +47611,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MA",
@@ -48052,7 +48046,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MCHP",
@@ -48955,7 +48949,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MAA",
@@ -49058,7 +49052,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MDLZ",
@@ -49353,7 +49347,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NEE",
@@ -49556,7 +49550,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PGR",
@@ -49739,7 +49733,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PLD",
@@ -49942,7 +49936,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PHM",
@@ -50117,7 +50111,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SBUX",
@@ -50780,7 +50774,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TROW",
@@ -51063,7 +51057,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TPL",
@@ -51526,7 +51520,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TFC",
@@ -51655,7 +51649,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "USB",
@@ -51737,7 +51731,7 @@
       "ocf_12q_sum": 30020000000,
       "ni_12q_sum": 21067000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UHS",
@@ -51906,7 +51900,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VLO",
@@ -52061,7 +52055,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VRTX",
@@ -52484,7 +52478,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WY",
@@ -52679,7 +52673,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WSM",
@@ -53254,7 +53248,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WDAY",
@@ -54549,7 +54543,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AFL",
@@ -55850,7 +55844,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "APD",
@@ -56319,7 +56313,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AEP",
@@ -56548,7 +56542,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ADP",
@@ -57809,7 +57803,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CDNS",
@@ -58678,7 +58672,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "C",
@@ -59147,7 +59141,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CCI",
@@ -59316,7 +59310,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ECL",
@@ -59951,7 +59945,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EOG",
@@ -60460,7 +60454,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EVRG",
@@ -60829,7 +60823,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HPE",
@@ -61238,7 +61232,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IBKR",
@@ -61407,7 +61401,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "JCI",
@@ -61676,7 +61670,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LRCX",
@@ -62217,7 +62211,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MPC",
@@ -62358,7 +62352,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MRK",
@@ -62487,7 +62481,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MSFT",
@@ -63148,7 +63142,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MS",
@@ -63469,7 +63463,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MSCI",
@@ -63670,7 +63664,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NXPI",
@@ -64599,7 +64593,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ON",
@@ -64748,7 +64742,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PCG",
@@ -64923,7 +64917,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PNW",
@@ -65032,7 +65026,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VRSN",
@@ -66321,7 +66315,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AON",
@@ -66482,7 +66476,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMAT",
@@ -66663,7 +66657,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BAC",
@@ -67970,7 +67964,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HUM",
@@ -68139,7 +68133,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "L",
@@ -68508,7 +68502,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MET",
@@ -69155,7 +69149,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VMC",
@@ -69476,7 +69470,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WM",
@@ -69725,7 +69719,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WEC",
@@ -70100,7 +70094,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AEE",
@@ -70349,7 +70343,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AXP",
@@ -70678,7 +70672,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SCHW",
@@ -71067,7 +71061,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DUK",
@@ -71236,7 +71230,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EBAY",
@@ -72525,7 +72519,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FITB",
@@ -73274,7 +73268,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HCA",
@@ -73943,7 +73937,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LYV",
@@ -74292,7 +74286,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UBER",
@@ -75575,7 +75569,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WAB",
@@ -76396,7 +76390,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MMM",
@@ -76719,342 +76713,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
-    },
-    {
-      "ticker": "AES",
-      "cik": 874761,
-      "name": "AES Corporation",
-      "composite_score": 1.0,
-      "insider_component": 0.0,
-      "share_count_component": 0.0,
-      "eightk_component": -2.0,
-      "late_filing_component": 0.0,
-      "governance_component": 0.0,
-      "thirteendg_component": 0.0,
-      "financials_component": 3.0,
-      "contributions": [
-        {
-          "category": "8k",
-          "label": "8-K Item 4.01 (auditor change)",
-          "weight": -2.0,
-          "detail": "filed 2026-07-27 / acc 0000874761-26-000138"
-        },
-        {
-          "category": "financial",
-          "label": "Gross margin expanded YoY (+400 bps)",
-          "weight": 1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "3-year OCF CAGR strong (+12.3%/yr)",
-          "weight": 1.0,
-          "detail": ""
-        },
-        {
-          "category": "financial",
-          "label": "3-year OCF/NI conversion strong (1.86x)",
-          "weight": 1.0,
-          "detail": "cash flow exceeds reported earnings - conservative accounting"
-        }
-      ],
-      "insider_buys_count": 0,
-      "insider_sells_count": 0,
-      "insider_buys_value": 0,
-      "insider_sells_value": 0,
-      "insider_buys_filings": 0,
-      "insider_sells_filings": 0,
-      "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 0,
-      "raw_buys_count": 0,
-      "raw_sells_count": 0,
-      "de_minimis_buys_count": 0,
-      "de_minimis_sells_count": 0,
-      "capped_buys_count": 0,
-      "capped_sells_count": 0,
-      "cluster_buyers": 0,
-      "cluster_sellers": 0,
-      "share_count_pct_change": 0.017664869086216988,
-      "share_count_latest": 713564658.0,
-      "share_count_prior": 713438630.0,
-      "share_count_latest_period_end": "2026-10-30",
-      "share_count_prior_period_end": "2026-07-31",
-      "latest_buy_date": null,
-      "latest_sell_date": null,
-      "has_4_02": false,
-      "has_4_01": true,
-      "director_resignations_concerning": 0,
-      "buyback_announcements": 0,
-      "buyback_announcements_raw": 0,
-      "nt_filings_count": 0,
-      "say_on_pay_latest_pct": null,
-      "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": null,
-      "has_13d_accumulation": false,
-      "has_13g_accumulation": false,
-      "latest_13d_filer": null,
-      "latest_13g_filer": null,
-      "dps_yoy_change_pct": 1.4925373134328477,
-      "dps_change_vs_baseline_pct": 0.0,
-      "dps_latest_quarter": 0.17595,
-      "dps_prior_baseline": 0.17595,
-      "dps_initiation": false,
-      "dps_cut": false,
-      "dps_split_suspected": false,
-      "dividends_paid_yoy_change_pct": 22.30769230769231,
-      "dividends_paid_change_vs_baseline_pct": 10.13215859030837,
-      "dividends_paid_ttm_latest": 477000000,
-      "gross_margin_yoy_change_bps": 399.730649097738,
-      "ocf_yoy_change_pct": 49.91539763113367,
-      "ocf_3yr_cagr_pct": 12.335727323723432,
-      "ocf_ttm_3yr_ago": 1875000000,
-      "ocf_ni_conversion_3yr": 1.864026585433398,
-      "ocf_12q_sum": 6731000000,
-      "ni_12q_sum": 3611000000,
-      "recent_transactions": [
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046928",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 28725.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "MONIE ALAIN",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046924",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 10907.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Jarred Aubrey Nicole",
-          "officer_title": "Vice President and Controller",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046930",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 275911.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Rubiolo Juan Ignacio",
-          "officer_title": "EVP, COO, Pres., Energy Infra.",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046923",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 2078523.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Gluski Andres",
-          "officer_title": "CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046923",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 36320.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Gluski Andres",
-          "officer_title": "CEO",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046922",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 223154.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Freedman Paul L",
-          "officer_title": "EVP, GC and Corp. Secretary",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046922",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 3243.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Freedman Paul L",
-          "officer_title": "EVP, GC and Corp. Secretary",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046926",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 1500.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Laulis Julia M.",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046927",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 334972.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Mendoza Tish",
-          "officer_title": "EVP & Chief HR Officer",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046927",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 31200.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Mendoza Tish",
-          "officer_title": "EVP & Chief HR Officer",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046921",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 235589.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Falu Ricardo Manuel",
-          "officer_title": "President",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-04",
-          "accession": "0001140361-26-046919",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 265494.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Coughlin Stephen",
-          "officer_title": "EVP and CFO",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        }
-      ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AIG",
@@ -77263,7 +76922,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMGN",
@@ -77440,7 +77099,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "APP",
@@ -77757,7 +77416,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AIZ",
@@ -77966,7 +77625,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ATO",
@@ -78375,7 +78034,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BALL",
@@ -78538,664 +78197,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
-    },
-    {
-      "ticker": "TECH",
-      "cik": 842023,
-      "name": "Bio-Techne",
-      "composite_score": 1.0,
-      "insider_component": 0.0,
-      "share_count_component": 0.0,
-      "eightk_component": 0.0,
-      "late_filing_component": 0.0,
-      "governance_component": 0.0,
-      "thirteendg_component": 0.0,
-      "financials_component": 1.0,
-      "contributions": [
-        {
-          "category": "financial",
-          "label": "3-year OCF/NI conversion strong (1.18x)",
-          "weight": 1.0,
-          "detail": "cash flow exceeds reported earnings - conservative accounting"
-        }
-      ],
-      "insider_buys_count": 0,
-      "insider_sells_count": 0,
-      "insider_buys_value": 0,
-      "insider_sells_value": 0,
-      "insider_buys_filings": 0,
-      "insider_sells_filings": 0,
-      "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 0,
-      "raw_buys_count": 0,
-      "raw_sells_count": 0,
-      "de_minimis_buys_count": 0,
-      "de_minimis_sells_count": 0,
-      "capped_buys_count": 0,
-      "capped_sells_count": 0,
-      "cluster_buyers": 0,
-      "cluster_sellers": 0,
-      "share_count_pct_change": 0.022388891615454005,
-      "share_count_latest": 157090727.0,
-      "share_count_prior": 157055564.0,
-      "share_count_latest_period_end": "2026-11-02",
-      "share_count_prior_period_end": "2026-10-09",
-      "latest_buy_date": null,
-      "latest_sell_date": null,
-      "has_4_02": false,
-      "has_4_01": false,
-      "director_resignations_concerning": 0,
-      "buyback_announcements": 0,
-      "buyback_announcements_raw": 0,
-      "nt_filings_count": 0,
-      "say_on_pay_latest_pct": null,
-      "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": null,
-      "has_13d_accumulation": false,
-      "has_13g_accumulation": false,
-      "latest_13d_filer": null,
-      "latest_13g_filer": null,
-      "dps_yoy_change_pct": 0.0,
-      "dps_change_vs_baseline_pct": 0.0,
-      "dps_latest_quarter": 0.08,
-      "dps_prior_baseline": 0.08,
-      "dps_initiation": false,
-      "dps_cut": false,
-      "dps_split_suspected": false,
-      "dividends_paid_yoy_change_pct": 1.618795793553075,
-      "dividends_paid_change_vs_baseline_pct": -0.3214413270367872,
-      "dividends_paid_ttm_latest": 50345000,
-      "gross_margin_yoy_change_bps": -29.17253017308758,
-      "ocf_yoy_change_pct": 6.115235735301782,
-      "ocf_3yr_cagr_pct": null,
-      "ocf_ttm_3yr_ago": null,
-      "ocf_ni_conversion_3yr": 1.1753264880085446,
-      "ocf_12q_sum": 581025000,
-      "ni_12q_sum": 494352000,
-      "recent_transactions": [
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000207",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 576.0,
-          "price": 73.0,
-          "value": 42048.0,
-          "insider_name": "Herr Amy E.",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000207",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 5430.0,
-          "price": 73.0,
-          "value": 396390.0,
-          "insider_name": "Herr Amy E.",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000206",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 6532.0,
-          "price": 73.0,
-          "value": 476836.0,
-          "insider_name": "Klimovsky Judith V.",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000205",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 11525.0,
-          "price": 73.0,
-          "value": 841325.0,
-          "insider_name": "Bushman Julie L",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000204",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 13737.0,
-          "price": 73.0,
-          "value": 1002801.0,
-          "insider_name": "Vessey Rupert",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000203",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 18161.0,
-          "price": 73.0,
-          "value": 1325753.0,
-          "insider_name": "KEEGAN JOSEPH D",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000202",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 18161.0,
-          "price": 73.0,
-          "value": 1325753.0,
-          "insider_name": "Seth Alpna",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000201",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 80004.0,
-          "price": 73.0,
-          "value": 5840292.0,
-          "insider_name": "HIGGINS JOHN L",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000200",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 59634.0,
-          "price": 73.0,
-          "value": 4353282.0,
-          "insider_name": "BAUMGARTNER ROBERT V",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000199",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 176720.0,
-          "price": 73.0,
-          "value": 12900560.0,
-          "insider_name": "Hippel James",
-          "officer_title": "CFO",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000198",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 10407.0,
-          "price": 73.0,
-          "value": 759711.0,
-          "insider_name": "Bohnen Shane",
-          "officer_title": "SVP - General Counsel",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000197",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 10237.0,
-          "price": 73.0,
-          "value": 747301.0,
-          "insider_name": "Crouse Steven C.",
-          "officer_title": "President - Diag & Spatial Bi",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000196",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 25031.0,
-          "price": 73.0,
-          "value": 1827263.0,
-          "insider_name": "Geist William",
-          "officer_title": "PRESIDENT, PROTEIN SCIENCES",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-12-02",
-          "filed_date": "2026-12-02",
-          "accession": "0000914190-26-000195",
-          "transaction_code": "D",
-          "acquired_disposed": "D",
-          "shares": 80509.0,
-          "price": 73.0,
-          "value": 5877157.0,
-          "insider_name": "Kelderman Kim",
-          "officer_title": "Chief Executive Officer",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-01",
-          "filed_date": "2026-11-03",
-          "accession": "0000914190-26-000175",
-          "transaction_code": "F",
-          "acquired_disposed": "D",
-          "shares": 2385.0,
-          "price": 72.66,
-          "value": 173294.1,
-          "insider_name": "Kelderman Kim",
-          "officer_title": "Chief Executive Officer",
-          "is_director": true,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-01",
-          "filed_date": "2026-11-03",
-          "accession": "0000914190-26-000174",
-          "transaction_code": "M",
-          "acquired_disposed": "A",
-          "shares": 11545.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Hippel James",
-          "officer_title": "CFO",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-01",
-          "filed_date": "2026-11-03",
-          "accession": "0000914190-26-000174",
-          "transaction_code": "F",
-          "acquired_disposed": "D",
-          "shares": 5096.0,
-          "price": 72.66,
-          "value": 370275.36,
-          "insider_name": "Hippel James",
-          "officer_title": "CFO",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000162",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Vessey Rupert",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000161",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Seth Alpna",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000160",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Klimovsky Judith V.",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000159",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Herr Amy E.",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000158",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "KEEGAN JOSEPH D",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000157",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "HIGGINS JOHN L",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000156",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Bushman Julie L",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-10-29",
-          "filed_date": "2026-11-02",
-          "accession": "0000914190-26-000155",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 2750.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "BAUMGARTNER ROBERT V",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-28",
-          "filed_date": "2026-09-30",
-          "accession": "0000914190-26-000142",
-          "transaction_code": "M",
-          "acquired_disposed": "A",
-          "shares": 15940.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "HIGGINS JOHN L",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-28",
-          "filed_date": "2026-09-30",
-          "accession": "0000914190-26-000142",
-          "transaction_code": "F",
-          "acquired_disposed": "D",
-          "shares": 5562.0,
-          "price": 72.51,
-          "value": 403300.62000000005,
-          "insider_name": "HIGGINS JOHN L",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-22",
-          "filed_date": "2026-09-24",
-          "accession": "0000914190-26-000139",
-          "transaction_code": "M",
-          "acquired_disposed": "A",
-          "shares": 15940.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "BAUMGARTNER ROBERT V",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-09-22",
-          "filed_date": "2026-09-24",
-          "accession": "0000914190-26-000139",
-          "transaction_code": "F",
-          "acquired_disposed": "D",
-          "shares": 5559.0,
-          "price": 72.55,
-          "value": 403305.45,
-          "insider_name": "BAUMGARTNER ROBERT V",
-          "officer_title": "",
-          "is_director": true,
-          "is_officer": false,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        }
-      ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BKNG",
@@ -79492,7 +78494,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BSX",
@@ -79689,7 +78691,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AVGO",
@@ -80146,7 +79148,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BXP",
@@ -80228,7 +79230,7 @@
       "ocf_12q_sum": 2568147000,
       "ni_12q_sum": 873048000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CPT",
@@ -80325,7 +79327,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CARR",
@@ -80542,7 +79544,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CNP",
@@ -80705,7 +79707,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CMG",
@@ -80882,7 +79884,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CI",
@@ -80979,7 +79981,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CLX",
@@ -81620,7 +80622,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CMS",
@@ -81708,7 +80710,7 @@
       "ocf_12q_sum": 8748000000,
       "ni_12q_sum": 2723000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CTSH",
@@ -82917,7 +81919,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CMI",
@@ -83234,7 +82236,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DLTR",
@@ -83431,7 +82433,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DTE",
@@ -83626,7 +82628,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EME",
@@ -83835,7 +82837,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EFX",
@@ -84164,7 +83166,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EXE",
@@ -84359,7 +83361,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FDS",
@@ -84588,7 +83590,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FAST",
@@ -84664,7 +83666,7 @@
       "ocf_12q_sum": 3962600000,
       "ni_12q_sum": 3865800000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FSLR",
@@ -84953,7 +83955,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FLEX",
@@ -85142,7 +84144,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IT",
@@ -85723,7 +84725,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HAS",
@@ -85940,7 +84942,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HSY",
@@ -87235,7 +86237,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HRL",
@@ -87544,7 +86546,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HWM",
@@ -87653,7 +86655,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IBM",
@@ -87729,7 +86731,7 @@
       "ocf_12q_sum": 52757000000,
       "ni_12q_sum": 17887000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ISRG",
@@ -88958,7 +87960,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "INVH",
@@ -89055,7 +88057,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IRM",
@@ -89492,7 +88494,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KLAC",
@@ -89787,7 +88789,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LLY",
@@ -90696,7 +89698,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MU",
@@ -91985,7 +90987,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NFLX",
@@ -93054,7 +92056,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NEM",
@@ -93323,7 +92325,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NWSA",
@@ -93800,7 +92802,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NWS",
@@ -94277,7 +93279,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NSC",
@@ -94494,7 +93496,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "OKE",
@@ -94783,7 +93785,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PLTR",
@@ -94836,7 +93838,7 @@
       "nt_filings_count": 0,
       "say_on_pay_latest_pct": null,
       "auditor_ratification_latest_pct": null,
-      "director_max_withhold_latest_pct": 14.52652428832063,
+      "director_max_withhold_latest_pct": null,
       "has_13d_accumulation": false,
       "has_13g_accumulation": false,
       "latest_13d_filer": null,
@@ -96060,7 +95062,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PYPL",
@@ -96897,7 +95899,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PPL",
@@ -97026,7 +96028,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PFG",
@@ -97703,7 +96705,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PEG",
@@ -98000,7 +97002,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RF",
@@ -98129,7 +97131,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ROL",
@@ -98372,7 +97374,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SBAC",
@@ -98521,7 +97523,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SJM",
@@ -98597,7 +97599,7 @@
       "ocf_12q_sum": 1666876000,
       "ni_12q_sum": 251800000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SNA",
@@ -98974,7 +97976,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SO",
@@ -99131,7 +98133,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LUV",
@@ -99228,7 +98230,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TXT",
@@ -99337,7 +98339,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TJX",
@@ -99486,7 +98488,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UNP",
@@ -99803,7 +98805,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VTR",
@@ -100398,7 +99400,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VZ",
@@ -100715,7 +99717,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VICI",
@@ -100972,7 +99974,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WFC",
@@ -101149,7 +100151,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WELL",
@@ -101478,7 +100480,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "XEL",
@@ -101747,7 +100749,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AOS",
@@ -101902,7 +100904,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ABT",
@@ -102037,7 +101039,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMD",
@@ -103332,7 +102334,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "APO",
@@ -103595,7 +102597,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BLK",
@@ -104018,7 +103020,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FIX",
@@ -104165,7 +103167,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CPRT",
@@ -104348,7 +103350,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GLW",
@@ -104471,7 +103473,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COST",
@@ -105760,7 +104762,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DVA",
@@ -106095,7 +105097,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DVN",
@@ -106270,7 +105272,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DOV",
@@ -106773,7 +105775,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EMR",
@@ -108056,7 +107058,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ETR",
@@ -108537,7 +107539,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DOC",
@@ -108920,7 +107922,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HBAN",
@@ -110129,7 +109131,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IDXX",
@@ -110890,7 +109892,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ITW",
@@ -111245,7 +110247,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ICE",
@@ -112008,7 +111010,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "JBL",
@@ -113303,7 +112305,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KEY",
@@ -113538,7 +112540,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LDOS",
@@ -113833,7 +112835,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MAS",
@@ -113968,7 +112970,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MDT",
@@ -114197,7 +113199,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NTRS",
@@ -114844,7 +113846,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ODFL",
@@ -115027,7 +114029,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PPG",
@@ -115242,7 +114244,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "QCOM",
@@ -116537,7 +115539,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "REG",
@@ -116740,7 +115742,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HOOD",
@@ -118023,7 +117025,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TXN",
@@ -118432,7 +117434,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TMO",
@@ -118907,7 +117909,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TSN",
@@ -120208,7 +119210,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UPS",
@@ -120323,7 +119325,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WTW",
@@ -120678,7 +119680,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AVY",
@@ -120813,7 +119815,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BE",
@@ -121176,7 +120178,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BR",
@@ -122011,7 +121013,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CB",
@@ -122420,7 +121422,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CIEN",
@@ -123695,7 +122697,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EXPE",
@@ -124330,7 +123332,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FERG",
@@ -125613,7 +124615,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FTV",
@@ -125902,7 +124904,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FOXA",
@@ -126265,7 +125267,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FOX",
@@ -126628,7 +125630,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GIS",
@@ -127131,7 +126133,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MGM",
@@ -128414,7 +127416,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "OTIS",
@@ -128717,7 +127719,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "O",
@@ -128858,7 +127860,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ROP",
@@ -129467,7 +128469,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DD",
@@ -129776,7 +128778,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GD",
@@ -130471,7 +129473,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LIN",
@@ -131034,7 +130036,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "STE",
@@ -131257,7 +130259,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TYL",
@@ -132158,7 +131160,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "V",
@@ -133453,7 +132455,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ABNB",
@@ -134723,7 +133725,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ADM",
@@ -134884,7 +133886,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "XYZ",
@@ -135974,7 +134976,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CHRW",
@@ -136077,7 +135079,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CRL",
@@ -136547,7 +135549,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ED",
@@ -136670,7 +135672,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DECK",
@@ -136933,7 +135935,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DLR",
@@ -137036,7 +136038,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "XOM",
@@ -137124,7 +136126,7 @@
       "ocf_12q_sum": 140898000000,
       "ni_12q_sum": 118486000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FDXF",
@@ -137193,7 +136195,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": null,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "F",
@@ -137503,7 +136505,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FTNT",
@@ -138566,7 +137568,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FCX",
@@ -138696,7 +137698,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GEHC",
@@ -138939,7 +137941,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GS",
@@ -139442,7 +138444,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HSIC",
@@ -139585,7 +138587,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IEX",
@@ -139734,7 +138736,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "INTC",
@@ -139963,7 +138965,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LMT",
@@ -140146,7 +139148,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LULU",
@@ -140261,7 +139263,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MTB",
@@ -140431,7 +139433,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MKC",
@@ -140712,7 +139714,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MOS",
@@ -140855,7 +139857,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NOC",
@@ -141118,7 +140120,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "OXY",
@@ -141247,7 +140249,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PM",
@@ -141341,7 +140343,7 @@
       "ocf_12q_sum": 4752000000,
       "ni_12q_sum": 31028000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PNC",
@@ -141423,7 +140425,7 @@
       "ocf_12q_sum": 13853000000,
       "ni_12q_sum": null,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PRU",
@@ -141846,7 +140848,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SPGI",
@@ -142049,7 +141051,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NOW",
@@ -143312,7 +142314,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SWKS",
@@ -144301,7 +143303,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SW",
@@ -144864,7 +143866,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SOLV",
@@ -144974,7 +143976,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TKO",
@@ -145304,7 +144306,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VRT",
@@ -145714,7 +144716,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VTRS",
@@ -145783,7 +144785,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": null,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DIS",
@@ -146586,7 +145588,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WAT",
@@ -146736,7 +145738,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WYNN",
@@ -146839,7 +145841,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ADBE",
@@ -148134,7 +147136,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ARE",
@@ -148629,7 +147631,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GOOGL",
@@ -149918,7 +148920,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GOOG",
@@ -151207,7 +150209,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COR",
@@ -152036,7 +151038,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CPAY",
@@ -152345,7 +151347,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CSGP",
@@ -152480,7 +151482,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HST",
@@ -152703,7 +151705,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IQV",
@@ -152840,7 +151842,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KKR",
@@ -153129,7 +152131,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MRVL",
@@ -154018,7 +153020,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MCO",
@@ -154733,7 +153735,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "OMC",
@@ -155102,7 +154104,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ORCL",
@@ -156143,7 +155145,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PSX",
@@ -156424,7 +155426,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "Q",
@@ -156601,7 +155603,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RJF",
@@ -157890,7 +156892,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TPR",
@@ -159077,7 +158079,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TRV",
@@ -159706,7 +158708,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "UAL",
@@ -159969,7 +158971,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "A",
@@ -161158,7 +160160,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ALLE",
@@ -161307,7 +160309,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ACGL",
@@ -161608,7 +160610,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ARES",
@@ -161917,7 +160919,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BRK-B",
@@ -163186,7 +162188,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DPZ",
@@ -163415,7 +162417,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LII",
@@ -163724,7 +162726,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MRSH",
@@ -164073,7 +163075,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "META",
@@ -165350,7 +164352,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MTD",
@@ -165979,7 +164981,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NDSN",
@@ -166468,7 +165470,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PANW",
@@ -167763,7 +166765,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RL",
@@ -168244,7 +167246,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RCL",
@@ -169539,7 +168541,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SLB",
@@ -169748,7 +168750,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GWW",
@@ -170037,7 +169039,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WMT",
@@ -171094,7 +170096,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GEN",
@@ -171603,7 +170605,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NDAQ",
@@ -172004,7 +171006,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NTAP",
@@ -173113,7 +172115,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "REGN",
@@ -174408,7 +173410,504 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
+    },
+    {
+      "ticker": "SN",
+      "cik": 1957132,
+      "name": "SharkNinja",
+      "composite_score": -0.75,
+      "insider_component": -0.75,
+      "share_count_component": 0.0,
+      "eightk_component": 0.0,
+      "late_filing_component": 0.0,
+      "governance_component": 0.0,
+      "thirteendg_component": 0.0,
+      "financials_component": 0.0,
+      "contributions": [
+        {
+          "category": "insider",
+          "label": "3 discretionary insider sells",
+          "weight": -0.75,
+          "detail": "across 3 filing(s)"
+        }
+      ],
+      "insider_buys_count": 0,
+      "insider_sells_count": 3,
+      "insider_buys_value": 0,
+      "insider_sells_value": 38685592.23,
+      "insider_buys_filings": 0,
+      "insider_sells_filings": 3,
+      "excluded_10b5_buys_count": 0,
+      "excluded_10b5_sells_count": 0,
+      "raw_buys_count": 0,
+      "raw_sells_count": 11,
+      "de_minimis_buys_count": 0,
+      "de_minimis_sells_count": 2,
+      "capped_buys_count": 0,
+      "capped_sells_count": 0,
+      "cluster_buyers": 0,
+      "cluster_sellers": 2,
+      "share_count_pct_change": 0.028358458065401305,
+      "share_count_latest": 140911501.0,
+      "share_count_prior": 140871552.0,
+      "share_count_latest_period_end": "2026-10-29",
+      "share_count_prior_period_end": "2026-07-30",
+      "latest_buy_date": null,
+      "latest_sell_date": "2026-12-01",
+      "has_4_02": false,
+      "has_4_01": false,
+      "director_resignations_concerning": 0,
+      "buyback_announcements": 0,
+      "buyback_announcements_raw": 0,
+      "nt_filings_count": 0,
+      "say_on_pay_latest_pct": null,
+      "auditor_ratification_latest_pct": null,
+      "director_max_withhold_latest_pct": null,
+      "has_13d_accumulation": false,
+      "has_13g_accumulation": false,
+      "latest_13d_filer": null,
+      "latest_13g_filer": null,
+      "dps_yoy_change_pct": null,
+      "dps_change_vs_baseline_pct": null,
+      "dps_latest_quarter": null,
+      "dps_prior_baseline": null,
+      "dps_initiation": false,
+      "dps_cut": false,
+      "dps_split_suspected": false,
+      "dividends_paid_yoy_change_pct": null,
+      "dividends_paid_change_vs_baseline_pct": null,
+      "dividends_paid_ttm_latest": null,
+      "gross_margin_yoy_change_bps": null,
+      "ocf_yoy_change_pct": null,
+      "ocf_3yr_cagr_pct": null,
+      "ocf_ttm_3yr_ago": null,
+      "ocf_ni_conversion_3yr": null,
+      "ocf_12q_sum": null,
+      "ni_12q_sum": null,
+      "recent_transactions": [
+        {
+          "transaction_date": "2026-12-01",
+          "filed_date": "2026-12-03",
+          "accession": "0000908834-26-000595",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 5100.0,
+          "price": 238.38,
+          "value": 1215738.0,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-01",
+          "filed_date": "2026-12-03",
+          "accession": "0000908834-26-000595",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 14900.0,
+          "price": 237.07,
+          "value": 3532343.0,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-16",
+          "filed_date": "2026-11-18",
+          "accession": "0000908834-26-000581",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 20000.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-16",
+          "filed_date": "2026-11-18",
+          "accession": "0000908834-26-000581",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 9670.0,
+          "price": 220.12,
+          "value": 2128560.4,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-16",
+          "filed_date": "2026-11-18",
+          "accession": "0000908834-26-000580",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 100000.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-16",
+          "filed_date": "2026-11-18",
+          "accession": "0000908834-26-000580",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 39350.0,
+          "price": 220.12,
+          "value": 8661722.0,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-09",
+          "accession": "0000908834-26-000512",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 2.0,
+          "price": 201.25,
+          "value": 402.5,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-09",
+          "accession": "0000908834-26-000512",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1.0,
+          "price": 218.45,
+          "value": 218.45,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-09",
+          "accession": "0000908834-26-000512",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 37863.0,
+          "price": 223.42,
+          "value": 8459351.459999999,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-09",
+          "accession": "0000908834-26-000512",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 2134.0,
+          "price": 224.09,
+          "value": 478208.06,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 23896.0,
+          "price": 218.26,
+          "value": 5215540.96,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 14513.0,
+          "price": 219.37,
+          "value": 3183716.81,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 20001.0,
+          "price": 220.33,
+          "value": 4406820.33,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 16401.0,
+          "price": 221.28,
+          "value": 3629213.28,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 12792.0,
+          "price": 222.47,
+          "value": 2845836.2399999998,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 11714.0,
+          "price": 223.51,
+          "value": 2618196.1399999997,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0000908834-26-000509",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 13839.0,
+          "price": 224.05,
+          "value": 3100627.95,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-10-09",
+          "filed_date": "2026-10-09",
+          "accession": "0000908834-26-000495",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 20000.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-09",
+          "filed_date": "2026-10-09",
+          "accession": "0000908834-26-000495",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 9670.0,
+          "price": 184.98,
+          "value": 1788756.5999999999,
+          "insider_name": "Shah Neil B.",
+          "officer_title": "Chief Commercial Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-09",
+          "filed_date": "2026-10-09",
+          "accession": "0000908834-26-000494",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 100000.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-09",
+          "filed_date": "2026-10-09",
+          "accession": "0000908834-26-000494",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 39350.0,
+          "price": 184.98,
+          "value": 7278963.0,
+          "insider_name": "Barrocas Mark",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        }
+      ],
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TDY",
@@ -174717,7 +174216,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VLTO",
@@ -175274,7 +174773,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ZBH",
@@ -175623,7 +175122,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "APTV",
@@ -175732,7 +175231,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BDX",
@@ -176369,7 +175868,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BF-B",
@@ -176457,7 +175956,7 @@
       "ocf_12q_sum": 1300600000,
       "ni_12q_sum": 2639000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CNC",
@@ -176712,7 +176211,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CVX",
@@ -177081,7 +176580,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CTAS",
@@ -177316,7 +176815,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DE",
@@ -177413,7 +176912,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EW",
@@ -177810,7 +177309,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ERIE",
@@ -178067,7 +177566,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FE",
@@ -178176,7 +177675,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GEV",
@@ -178359,7 +177858,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GNRC",
@@ -179194,7 +178693,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GPC",
@@ -179311,7 +178810,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HAL",
@@ -179420,7 +178919,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HLT",
@@ -180169,7 +179668,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HONA",
@@ -180292,7 +179791,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HPQ",
@@ -180587,7 +180086,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HII",
@@ -181084,7 +180583,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "INCY",
@@ -182221,7 +181720,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IP",
@@ -182297,7 +181796,7 @@
       "ocf_12q_sum": 6099000000,
       "ni_12q_sum": -4355000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IVZ",
@@ -182686,7 +182185,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "JPM",
@@ -182955,7 +182454,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KHC",
@@ -183031,7 +182530,7 @@
       "ocf_12q_sum": 4349000000,
       "ni_12q_sum": -7904000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LITE",
@@ -183880,7 +183379,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MAR",
@@ -184841,7 +184340,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MCK",
@@ -185050,7 +184549,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MPWR",
@@ -185639,7 +185138,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NRG",
@@ -186108,7 +185607,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NVR",
@@ -186205,7 +185704,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "OKTA",
@@ -187428,7 +186927,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PCAR",
@@ -187731,7 +187230,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PNR",
@@ -188006,7 +187505,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PWR",
@@ -188100,7 +187599,7 @@
       "ocf_12q_sum": 2403264000,
       "ni_12q_sum": 3213278000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RMD",
@@ -189033,7 +188532,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SHW",
@@ -189422,7 +188921,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TSCO",
@@ -189617,7 +189116,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TT",
@@ -189740,7 +189239,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VST",
@@ -189997,7 +189496,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AZO",
@@ -190518,7 +190017,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CL",
@@ -191555,7 +191054,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EXPD",
@@ -191658,7 +191157,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "IR",
@@ -191807,7 +191306,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "JNJ",
@@ -191930,7 +191429,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KMB",
@@ -192233,7 +191732,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PEP",
@@ -193060,7 +192559,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "STT",
@@ -193395,7 +192894,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TTWO",
@@ -193938,7 +193437,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TSLA",
@@ -194061,7 +193560,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WDC",
@@ -195368,7 +194867,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ZBRA",
@@ -195491,7 +194990,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CRWD",
@@ -196768,7 +196267,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FANG",
@@ -197231,7 +196730,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DASH",
@@ -198508,7 +198007,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "P",
@@ -199785,7 +199284,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "GE",
@@ -200100,7 +199599,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PG",
@@ -201049,7 +200548,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RDDT",
@@ -202338,7 +201837,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SNPS",
@@ -202673,7 +202172,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VEEV",
@@ -203374,7 +202873,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "STZ",
@@ -203737,7 +203236,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DDOG",
@@ -205014,7 +204513,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KEYS",
@@ -206291,7 +205790,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TWLO",
@@ -207154,7 +206653,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "YUM",
@@ -207707,7 +207206,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AMCR",
@@ -208444,7 +207943,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BRO",
@@ -208573,7 +208072,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CAH",
@@ -208956,7 +208455,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CHD",
@@ -209413,7 +208912,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CFG",
@@ -209742,7 +209241,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HUBB",
@@ -209851,7 +209350,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PODD",
@@ -210038,7 +209537,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LH",
@@ -210481,7 +209980,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MSI",
@@ -211782,7 +211281,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NUE",
@@ -212105,7 +211604,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ROST",
@@ -212386,7 +211885,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SYK",
@@ -212841,7 +212340,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SMCI",
@@ -213796,7 +213295,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "SYY",
@@ -214451,7 +213950,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TER",
@@ -214894,7 +214393,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "WRB",
@@ -214988,7 +214487,7 @@
       "ocf_12q_sum": 3880021000,
       "ni_12q_sum": 4907407000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ZTS",
@@ -215163,7 +214662,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ABBV",
@@ -215366,7 +214865,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "APH",
@@ -215813,7 +215312,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ANET",
@@ -217102,7 +216601,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AJG",
@@ -217671,7 +217170,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CVNA",
@@ -218954,7 +218453,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CHTR",
@@ -219115,7 +218614,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KO",
@@ -219610,7 +219109,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ORLY",
@@ -220293,7 +219792,650 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
+    },
+    {
+      "ticker": "RKT",
+      "cik": 1805284,
+      "name": "Rocket Companies",
+      "composite_score": -2.25,
+      "insider_component": -0.25,
+      "share_count_component": 0.0,
+      "eightk_component": -2.0,
+      "late_filing_component": 0.0,
+      "governance_component": 0.0,
+      "thirteendg_component": 0.0,
+      "financials_component": 0.0,
+      "contributions": [
+        {
+          "category": "insider",
+          "label": "1 discretionary insider sell",
+          "weight": -0.25,
+          "detail": "across 1 filing(s)"
+        },
+        {
+          "category": "8k",
+          "label": "Director resignation without 'no disagreement' language",
+          "weight": -2.0,
+          "detail": "filed 2026-08-17 / acc 0001628280-26-057366"
+        }
+      ],
+      "insider_buys_count": 0,
+      "insider_sells_count": 1,
+      "insider_buys_value": 0,
+      "insider_sells_value": 600000000.0,
+      "insider_buys_filings": 0,
+      "insider_sells_filings": 1,
+      "excluded_10b5_buys_count": 0,
+      "excluded_10b5_sells_count": 5,
+      "raw_buys_count": 0,
+      "raw_sells_count": 1,
+      "de_minimis_buys_count": 0,
+      "de_minimis_sells_count": 0,
+      "capped_buys_count": 0,
+      "capped_sells_count": 0,
+      "cluster_buyers": 0,
+      "cluster_sellers": 1,
+      "share_count_pct_change": null,
+      "share_count_latest": null,
+      "share_count_prior": null,
+      "share_count_latest_period_end": null,
+      "share_count_prior_period_end": null,
+      "latest_buy_date": null,
+      "latest_sell_date": "2026-12-02",
+      "has_4_02": false,
+      "has_4_01": false,
+      "director_resignations_concerning": 1,
+      "buyback_announcements": 0,
+      "buyback_announcements_raw": 0,
+      "nt_filings_count": 0,
+      "say_on_pay_latest_pct": null,
+      "auditor_ratification_latest_pct": null,
+      "director_max_withhold_latest_pct": null,
+      "has_13d_accumulation": false,
+      "has_13g_accumulation": false,
+      "latest_13d_filer": null,
+      "latest_13g_filer": null,
+      "dps_yoy_change_pct": null,
+      "dps_change_vs_baseline_pct": null,
+      "dps_latest_quarter": null,
+      "dps_prior_baseline": null,
+      "dps_initiation": false,
+      "dps_cut": false,
+      "dps_split_suspected": false,
+      "dividends_paid_yoy_change_pct": null,
+      "dividends_paid_change_vs_baseline_pct": null,
+      "dividends_paid_ttm_latest": null,
+      "gross_margin_yoy_change_bps": null,
+      "ocf_yoy_change_pct": null,
+      "ocf_3yr_cagr_pct": null,
+      "ocf_ttm_3yr_ago": null,
+      "ocf_ni_conversion_3yr": null,
+      "ocf_12q_sum": null,
+      "ni_12q_sum": 1090620000,
+      "recent_transactions": [
+        {
+          "transaction_date": "2026-12-04",
+          "filed_date": "2026-12-04",
+          "accession": "0000950142-26-003211",
+          "transaction_code": "G",
+          "acquired_disposed": "D",
+          "shares": 2643754.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Gilbert Daniel B",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-02",
+          "filed_date": "2026-12-04",
+          "accession": "0000950157-26-001315",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 40000000.0,
+          "price": 15.0,
+          "value": 600000000.0,
+          "insider_name": "Gilbert Jennifer L.",
+          "officer_title": "",
+          "is_director": false,
+          "is_officer": false,
+          "is_ten_percent_owner": true,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": true
+        },
+        {
+          "transaction_date": "2026-12-01",
+          "filed_date": "2026-12-02",
+          "accession": "0001543932-26-000011",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 225000.0,
+          "price": 14.81,
+          "value": 3332250.0,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-16",
+          "filed_date": "2026-11-17",
+          "accession": "0001861590-26-000004",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 15681.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Blitzer Adam",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "filed_date": "2026-11-06",
+          "accession": "0002028112-26-000002",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 51683.0,
+          "price": 14.82,
+          "value": 765942.06,
+          "insider_name": "Malhotra Shawn",
+          "officer_title": "Chief Technology Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-11-02",
+          "filed_date": "2026-11-03",
+          "accession": "0001543932-26-000009",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 225000.0,
+          "price": 13.75,
+          "value": 3093750.0,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-07",
+          "filed_date": "2026-10-08",
+          "accession": "0001805284-26-000119",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 12860.0,
+          "price": 11.59,
+          "value": 149047.4,
+          "insider_name": "Mildenhall Jonathan",
+          "officer_title": "Chief Marketing Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-07",
+          "filed_date": "2026-10-08",
+          "accession": "0001805284-26-000118",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 13751.0,
+          "price": 11.59,
+          "value": 159374.09,
+          "insider_name": "Malhotra Shawn",
+          "officer_title": "Chief Technology Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-07",
+          "filed_date": "2026-10-08",
+          "accession": "0001805284-26-000117",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 8056.0,
+          "price": 11.59,
+          "value": 93369.04,
+          "insider_name": "Banfield William D.",
+          "officer_title": "Chief Business Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-07",
+          "filed_date": "2026-10-08",
+          "accession": "0001805284-26-000116",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 8056.0,
+          "price": 11.59,
+          "value": 93369.04,
+          "insider_name": "Lovier Heather M.",
+          "officer_title": "Chief Operating Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-07",
+          "filed_date": "2026-10-08",
+          "accession": "0001805284-26-000115",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 2302.0,
+          "price": 11.59,
+          "value": 26680.18,
+          "insider_name": "Edwards Noah A.",
+          "officer_title": "Chief Accounting Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-07",
+          "filed_date": "2026-10-08",
+          "accession": "0001805284-26-000114",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 16112.0,
+          "price": 11.59,
+          "value": 186738.08,
+          "insider_name": "Brown Brian Nicholas",
+          "officer_title": "President  & Chief Fin Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-02",
+          "filed_date": "2026-10-05",
+          "accession": "0001543932-26-000007",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 92300.0,
+          "price": 12.39,
+          "value": 1143597.0,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-01",
+          "filed_date": "2026-10-02",
+          "accession": "0001543932-26-000004",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 57200.0,
+          "price": 11.51,
+          "value": 658372.0,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-10-01",
+          "filed_date": "2026-10-02",
+          "accession": "0001543932-26-000004",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 132700.0,
+          "price": 12.01,
+          "value": 1593727.0,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-15",
+          "filed_date": "2026-09-16",
+          "accession": "0001805284-26-000107",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 225000.0,
+          "price": 13.11,
+          "value": 2949750.0,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-08",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000103",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 14675.0,
+          "price": 14.06,
+          "value": 206330.5,
+          "insider_name": "Brown Brian Nicholas",
+          "officer_title": "President  & Chief Fin Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-08",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000099",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 58259.0,
+          "price": 14.06,
+          "value": 819121.54,
+          "insider_name": "Krishna Varun",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000105",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 61315.0,
+          "price": 14.06,
+          "value": 862088.9,
+          "insider_name": "Banfield William D.",
+          "officer_title": "Chief Business Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000104",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 12009.0,
+          "price": 14.06,
+          "value": 168846.54,
+          "insider_name": "Edwards Noah A.",
+          "officer_title": "Chief Accounting Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000103",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 44042.0,
+          "price": 14.06,
+          "value": 619230.52,
+          "insider_name": "Brown Brian Nicholas",
+          "officer_title": "President  & Chief Fin Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000102",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 37930.0,
+          "price": 14.06,
+          "value": 533295.8,
+          "insider_name": "Malhotra Shawn",
+          "officer_title": "Chief Technology Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000101",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 29279.0,
+          "price": 14.06,
+          "value": 411662.74,
+          "insider_name": "Bray Jesse K",
+          "officer_title": "Pres & CEO, Rocket Mortgage",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000100",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 61669.0,
+          "price": 14.06,
+          "value": 867066.14,
+          "insider_name": "Lovier Heather M.",
+          "officer_title": "Chief Operating Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000099",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 126999.0,
+          "price": 14.06,
+          "value": 1785605.9400000002,
+          "insider_name": "Krishna Varun",
+          "officer_title": "Chief Executive Officer",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000098",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 14796.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Rizik Matthew",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000098",
+          "transaction_code": "J",
+          "acquired_disposed": "D",
+          "shares": 14796.0,
+          "price": 14.06,
+          "value": 208031.76,
+          "insider_name": "Rizik Matthew",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-09-07",
+          "filed_date": "2026-09-09",
+          "accession": "0001805284-26-000097",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 80287.0,
+          "price": 14.06,
+          "value": 1128835.22,
+          "insider_name": "Mildenhall Jonathan",
+          "officer_title": "Chief Marketing Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        }
+      ],
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "RTX",
@@ -220542,7 +220684,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DHR",
@@ -221183,7 +221325,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "EL",
@@ -222232,7 +222374,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BEN",
@@ -222741,7 +222883,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "HON",
@@ -222916,7 +223058,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BBY",
@@ -223245,7 +223387,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CME",
@@ -224546,7 +224688,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "STX",
@@ -225835,7 +225977,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "TGT",
@@ -226084,7 +226226,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "CBRE",
@@ -226227,7 +226369,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DELL",
@@ -227528,7 +227670,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "DOW",
@@ -227751,7 +227893,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LHX",
@@ -227926,7 +228068,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MLM",
@@ -228221,7 +228363,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MNST",
@@ -228364,7 +228506,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NCLH",
@@ -228452,7 +228594,7 @@
       "ocf_12q_sum": 3132347000,
       "ni_12q_sum": 2156060000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PFE",
@@ -228534,7 +228676,7 @@
       "ocf_12q_sum": 29217000000,
       "ni_12q_sum": 28208000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "PSA",
@@ -228703,7 +228845,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "VYLR",
@@ -229192,7 +229334,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AME",
@@ -229561,7 +229703,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "AXON",
@@ -230216,7 +230358,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NVDA",
@@ -231063,7 +231205,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "FISV",
@@ -231226,7 +231368,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ULTA",
@@ -231367,7 +231509,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "BAX",
@@ -231502,7 +231644,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "LYB",
@@ -231897,7 +232039,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "MRNA",
@@ -233146,7 +233288,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "NKE",
@@ -233621,7 +233763,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "KDP",
@@ -233888,7 +234030,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "ALGN",
@@ -233988,7 +234130,7 @@
       "ocf_12q_sum": 1008231000,
       "ni_12q_sum": 1269294000,
       "recent_transactions": [],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     },
     {
       "ticker": "COIN",
@@ -234537,11 +234679,29 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-07"
     }
   ],
   "universe_changes": {
-    "added": [],
-    "removed": []
+    "added": [
+      {
+        "ticker": "RKT",
+        "name": "Rocket Companies"
+      },
+      {
+        "ticker": "SN",
+        "name": "SharkNinja"
+      }
+    ],
+    "removed": [
+      {
+        "ticker": "AES",
+        "name": "AES Corporation"
+      },
+      {
+        "ticker": "TECH",
+        "name": "Bio-Techne"
+      }
+    ]
   }
 }

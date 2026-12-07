@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "current_members": [
     {
       "ticker": "MMM",
@@ -47,13 +47,6 @@
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
       "cik": 2488,
-      "added_date": "2026-05-17",
-      "removed_date": null
-    },
-    {
-      "ticker": "AES",
-      "name": "AES Corporation",
-      "cik": 874761,
       "added_date": "2026-05-17",
       "removed_date": null
     },
@@ -432,13 +425,6 @@
       "ticker": "BBY",
       "name": "Best Buy",
       "cik": 764478,
-      "added_date": "2026-05-17",
-      "removed_date": null
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "cik": 842023,
       "added_date": "2026-05-17",
       "removed_date": null
     },
@@ -2760,6 +2746,13 @@
       "removed_date": null
     },
     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "cik": 1805284,
+      "added_date": "2026-12-07",
+      "removed_date": null
+    },
+    {
       "ticker": "ROK",
       "name": "Rockwell Automation",
       "cik": 1024478,
@@ -2855,6 +2848,13 @@
       "name": "ServiceNow",
       "cik": 1373715,
       "added_date": "2026-05-17",
+      "removed_date": null
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "cik": 1957132,
+      "added_date": "2026-12-07",
       "removed_date": null
     },
     {
@@ -3635,6 +3635,20 @@
       "cik": 1944048,
       "added_date": "2026-05-17",
       "removed_date": "2026-11-05"
+    },
+    {
+      "ticker": "AES",
+      "name": "AES Corporation",
+      "cik": 874761,
+      "added_date": "2026-05-17",
+      "removed_date": "2026-12-07"
+    },
+    {
+      "ticker": "TECH",
+      "name": "Bio-Techne",
+      "cik": 842023,
+      "added_date": "2026-05-17",
+      "removed_date": "2026-12-07"
     }
   ]
 }
