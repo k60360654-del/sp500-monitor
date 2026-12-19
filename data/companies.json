@@ -205936,6 +205936,26 @@
       "ni_12q_sum": 8774000000,
       "recent_transactions": [
         {
+          "transaction_date": "2026-12-18",
+          "filed_date": "2026-12-18",
+          "accession": "0000093751-26-000764",
+          "transaction_code": "A",
+          "acquired_disposed": "A",
+          "shares": 13981.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Shelton Mark",
+          "officer_title": "EVP; Gen Counsel and Secretary",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
           "transaction_date": "2026-12-11",
           "filed_date": "2026-12-15",
           "accession": "0000093751-26-000762",

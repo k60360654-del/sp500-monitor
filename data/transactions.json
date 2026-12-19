@@ -1587601,6 +1587601,25 @@
       "officer_title": "Executive Vice President",
       "is_discretionary_buy": false,
       "is_discretionary_sell": false
+    },
+    {
+      "cik": 93751,
+      "accession": "0000093751-26-000764",
+      "filed_date": "2026-12-18",
+      "transaction_date": "2026-12-18",
+      "transaction_code": "A",
+      "shares": 13981.0,
+      "price_per_share": 0.0,
+      "value": 0.0,
+      "acquired_disposed": "A",
+      "is_10b5_1": false,
+      "insider_name": "Shelton Mark",
+      "is_director": false,
+      "is_officer": true,
+      "is_ten_percent_owner": false,
+      "officer_title": "EVP; Gen Counsel and Secretary",
+      "is_discretionary_buy": false,
+      "is_discretionary_sell": false
     }
   ],
   "1022671": [
