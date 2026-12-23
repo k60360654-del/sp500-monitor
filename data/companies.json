@@ -47628,7 +47628,7 @@
       "insider_buys_filings": 0,
       "insider_sells_filings": 0,
       "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 1,
+      "excluded_10b5_sells_count": 2,
       "raw_buys_count": 0,
       "raw_sells_count": 0,
       "de_minimis_buys_count": 0,
@@ -47675,6 +47675,26 @@
       "ocf_12q_sum": 22006122000,
       "ni_12q_sum": 22522000000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-21",
+          "filed_date": "2026-12-23",
+          "accession": "0000821189-26-000234",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 2393.0,
+          "price": 142.34,
+          "value": 340619.62,
+          "insider_name": "Leitzell Jeffrey R.",
+          "officer_title": "EVP & COO",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-18",
           "filed_date": "2026-12-22",
@@ -52812,7 +52832,7 @@
       "insider_buys_filings": 0,
       "insider_sells_filings": 0,
       "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 5,
+      "excluded_10b5_sells_count": 6,
       "raw_buys_count": 0,
       "raw_sells_count": 0,
       "de_minimis_buys_count": 0,
@@ -52859,6 +52879,26 @@
       "ocf_12q_sum": 29247000000,
       "ni_12q_sum": 25066600000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-21",
+          "filed_date": "2026-12-23",
+          "accession": "0000080661-26-000400",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 1227.0,
+          "price": 226.39,
+          "value": 277780.52999999997,
+          "insider_name": "Broz Steven",
+          "officer_title": "Chief Information Officer",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-18",
           "filed_date": "2026-12-21",
@@ -99875,7 +99915,7 @@
           "category": "8k",
           "label": "1 buyback announcement",
           "weight": 1.0,
-          "detail": "latest filed 2026-12-22 (capped from 97 announcements in window)"
+          "detail": "latest filed 2026-12-23 (capped from 97 announcements in window)"
         }
       ],
       "insider_buys_count": 0,
@@ -100352,7 +100392,7 @@
           "category": "8k",
           "label": "1 buyback announcement",
           "weight": 1.0,
-          "detail": "latest filed 2026-12-22 (capped from 97 announcements in window)"
+          "detail": "latest filed 2026-12-23 (capped from 97 announcements in window)"
         }
       ],
       "insider_buys_count": 0,
@@ -105998,6 +106038,26 @@
       "ocf_12q_sum": 13299000000,
       "ni_12q_sum": 13934000000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-21",
+          "filed_date": "2026-12-23",
+          "accession": "0001193125-26-507472",
+          "transaction_code": "G",
+          "acquired_disposed": "D",
+          "shares": 13165.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Kerr, II James Y",
+          "officer_title": "Chairman, President & CEO, GAS",
+          "is_director": false,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-18",
           "filed_date": "2026-12-22",
@@ -149468,6 +149528,46 @@
       "ocf_12q_sum": 740600000,
       "ni_12q_sum": 2861300000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-22",
+          "filed_date": "2026-12-23",
+          "accession": "0000063754-26-000367",
+          "transaction_code": "M",
+          "acquired_disposed": "A",
+          "shares": 2568.0,
+          "price": 0.0,
+          "value": 0.0,
+          "insider_name": "Foley Brendan M",
+          "officer_title": "Chairman, President & CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
+        {
+          "transaction_date": "2026-12-22",
+          "filed_date": "2026-12-23",
+          "accession": "0000063754-26-000367",
+          "transaction_code": "F",
+          "acquired_disposed": "D",
+          "shares": 2568.0,
+          "price": 46.785,
+          "value": 120143.87999999999,
+          "insider_name": "Foley Brendan M",
+          "officer_title": "Chairman, President & CEO",
+          "is_director": true,
+          "is_officer": true,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": false,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-15",
           "filed_date": "2026-12-17",
@@ -215763,7 +215863,7 @@
       "insider_buys_filings": 0,
       "insider_sells_filings": 7,
       "excluded_10b5_buys_count": 0,
-      "excluded_10b5_sells_count": 3,
+      "excluded_10b5_sells_count": 4,
       "raw_buys_count": 0,
       "raw_sells_count": 7,
       "de_minimis_buys_count": 0,
@@ -215810,6 +215910,26 @@
       "ocf_12q_sum": 2939000000,
       "ni_12q_sum": 3162000000,
       "recent_transactions": [
+        {
+          "transaction_date": "2026-12-21",
+          "filed_date": "2026-12-23",
+          "accession": "0001418953-26-000011",
+          "transaction_code": "S",
+          "acquired_disposed": "D",
+          "shares": 9533.0,
+          "price": 333.84,
+          "value": 3182496.7199999997,
+          "insider_name": "Nersesian Ronald S.",
+          "officer_title": "",
+          "is_director": true,
+          "is_officer": false,
+          "is_ten_percent_owner": false,
+          "is_10b5_1": true,
+          "is_price_anomaly": false,
+          "is_programmatic_buyer": false,
+          "counted_as_buy": false,
+          "counted_as_sell": false
+        },
         {
           "transaction_date": "2026-12-18",
           "filed_date": "2026-12-22",
@@ -216980,26 +217100,6 @@
           "price": 0.0,
           "value": 0.0,
           "insider_name": "ALLOUCHE ARNAUD",
-          "officer_title": "SVP",
-          "is_director": false,
-          "is_officer": true,
-          "is_ten_percent_owner": false,
-          "is_10b5_1": false,
-          "is_price_anomaly": false,
-          "is_programmatic_buyer": false,
-          "counted_as_buy": false,
-          "counted_as_sell": false
-        },
-        {
-          "transaction_date": "2026-11-18",
-          "filed_date": "2026-11-20",
-          "accession": "0001621346-26-000012",
-          "transaction_code": "A",
-          "acquired_disposed": "A",
-          "shares": 18331.0,
-          "price": 0.0,
-          "value": 0.0,
-          "insider_name": "Estrada Ingrid A",
           "officer_title": "SVP",
           "is_director": false,
           "is_officer": true,
@@ -248928,25 +249028,7 @@
     }
   ],
   "universe_changes": {
-    "added": [
-      {
-        "ticker": "LNG",
-        "name": "Cheniere Energy"
-      },
-      {
-        "ticker": "ROIV",
-        "name": "Roivant Sciences"
-      }
-    ],
-    "removed": [
-      {
-        "ticker": "ARE",
-        "name": "Alexandria Real Estate Equities"
-      },
-      {
-        "ticker": "MOS",
-        "name": "Mosaic Company (The)"
-      }
-    ]
+    "added": [],
+    "removed": []
   }
 }
