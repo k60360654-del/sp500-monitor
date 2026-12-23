@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "current_members": [
     {
       "ticker": "MMM",
@@ -89,13 +89,6 @@
       "ticker": "ALB",
       "name": "Albemarle Corporation",
       "cik": 915913,
-      "added_date": "2026-05-17",
-      "removed_date": null
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "cik": 1035443,
       "added_date": "2026-05-17",
       "removed_date": null
     },
@@ -678,6 +671,13 @@
       "name": "Charter Communications",
       "cik": 1091667,
       "added_date": "2026-05-17",
+      "removed_date": null
+    },
+    {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "cik": 3570,
+      "added_date": "2026-12-23",
       "removed_date": null
     },
     {
@@ -2242,13 +2242,6 @@
       "removed_date": null
     },
     {
-      "ticker": "MOS",
-      "name": "Mosaic Company (The)",
-      "cik": 1285785,
-      "added_date": "2026-05-17",
-      "removed_date": null
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "cik": 68505,
@@ -2757,6 +2750,13 @@
       "name": "Rockwell Automation",
       "cik": 1024478,
       "added_date": "2026-05-17",
+      "removed_date": null
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "cik": 1635088,
+      "added_date": "2026-12-23",
       "removed_date": null
     },
     {
@@ -3649,6 +3649,20 @@
       "cik": 842023,
       "added_date": "2026-05-17",
       "removed_date": "2026-12-07"
+    },
+    {
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "cik": 1035443,
+      "added_date": "2026-05-17",
+      "removed_date": "2026-12-23"
+    },
+    {
+      "ticker": "MOS",
+      "name": "Mosaic Company (The)",
+      "cik": 1285785,
+      "added_date": "2026-05-17",
+      "removed_date": "2026-12-23"
     }
   ]
 }
