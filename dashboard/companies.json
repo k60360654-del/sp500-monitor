@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "weights": {
     "insider_buy": 1.0,
     "insider_sell": -0.25,
@@ -364,7 +364,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BG",
@@ -993,7 +993,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "URI",
@@ -1180,7 +1180,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MO",
@@ -1301,7 +1301,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ETN",
@@ -1570,7 +1570,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BX",
@@ -2645,7 +2645,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GL",
@@ -2872,7 +2872,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WMB",
@@ -3193,7 +3193,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CF",
@@ -3308,7 +3308,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FFIV",
@@ -4603,7 +4603,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LVS",
@@ -4772,7 +4772,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ROK",
@@ -6067,7 +6067,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CRM",
@@ -6942,7 +6942,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TMUS",
@@ -7177,7 +7177,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "XYL",
@@ -7344,7 +7344,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CPRT",
@@ -7839,7 +7839,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CRH",
@@ -8048,7 +8048,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AAPL",
@@ -9269,7 +9269,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COHR",
@@ -10576,7 +10576,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EG",
@@ -10871,7 +10871,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GDDY",
@@ -11266,7 +11266,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NI",
@@ -11447,7 +11447,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VRSK",
@@ -11928,7 +11928,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AKAM",
@@ -12117,7 +12117,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "APA",
@@ -12400,7 +12400,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COF",
@@ -13049,7 +13049,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CDW",
@@ -13618,7 +13618,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LNG",
@@ -13747,7 +13747,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CVS",
@@ -14056,7 +14056,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DAL",
@@ -14397,7 +14397,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DXCM",
@@ -14798,7 +14798,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EQT",
@@ -14886,7 +14886,7 @@
       "ocf_12q_sum": 12564590000,
       "ni_12q_sum": 4384852000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ESS",
@@ -14974,7 +14974,7 @@
       "ocf_12q_sum": 2968757000,
       "ni_12q_sum": 780701000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EXC",
@@ -15062,7 +15062,7 @@
       "ocf_12q_sum": 12584000000,
       "ni_12q_sum": 6312000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GM",
@@ -15245,7 +15245,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HPE",
@@ -16534,7 +16534,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "J",
@@ -17543,7 +17543,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LEN",
@@ -18238,7 +18238,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MCD",
@@ -18367,7 +18367,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MCHP",
@@ -19316,7 +19316,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MAA",
@@ -19439,7 +19439,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PH",
@@ -19808,7 +19808,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DGX",
@@ -20837,7 +20837,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RVTY",
@@ -20966,7 +20966,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SYF",
@@ -21689,7 +21689,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TRGP",
@@ -21777,7 +21777,7 @@
       "ocf_12q_sum": 6933100000,
       "ni_12q_sum": 5287800000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TEL",
@@ -22626,7 +22626,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TDG",
@@ -23209,7 +23209,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TRMB",
@@ -23518,7 +23518,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UNH",
@@ -24127,7 +24127,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WST",
@@ -24248,7 +24248,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WY",
@@ -24463,7 +24463,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ACN",
@@ -25764,7 +25764,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ALB",
@@ -25939,7 +25939,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMT",
@@ -26414,7 +26414,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMP",
@@ -26549,7 +26549,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BA",
@@ -26904,7 +26904,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BMY",
@@ -27239,7 +27239,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CSX",
@@ -27414,7 +27414,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EQIX",
@@ -28189,7 +28189,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FRT",
@@ -28484,7 +28484,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GILD",
@@ -29759,7 +29759,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "JKHY",
@@ -30134,7 +30134,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KIM",
@@ -30269,7 +30269,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KMI",
@@ -30564,7 +30564,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MU",
@@ -31859,7 +31859,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PKG",
@@ -31974,7 +31974,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PAYX",
@@ -32409,7 +32409,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RSG",
@@ -32524,7 +32524,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SNDK",
@@ -33359,7 +33359,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SRE",
@@ -33474,7 +33474,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SWK",
@@ -33721,7 +33721,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "STLD",
@@ -34628,7 +34628,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UDR",
@@ -34743,7 +34743,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CCL",
@@ -34918,7 +34918,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CASY",
@@ -35279,7 +35279,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COP",
@@ -35634,7 +35634,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ELV",
@@ -36089,7 +36089,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EXR",
@@ -36224,7 +36224,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ILMN",
@@ -37239,7 +37239,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PTC",
@@ -38120,7 +38120,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ADI",
@@ -39415,7 +39415,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ES",
@@ -39610,7 +39610,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FDX",
@@ -40505,7 +40505,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HD",
@@ -40740,7 +40740,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KR",
@@ -41215,7 +41215,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LNT",
@@ -41297,7 +41297,7 @@
       "ocf_12q_sum": 2721900000,
       "ni_12q_sum": 2300000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ALL",
@@ -41932,7 +41932,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMZN",
@@ -43215,7 +43215,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AWK",
@@ -43297,7 +43297,7 @@
       "ocf_12q_sum": 2923493000,
       "ni_12q_sum": 3316000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "T",
@@ -43960,7 +43960,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ADSK",
@@ -44063,7 +44063,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BKR",
@@ -44266,7 +44266,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BIIB",
@@ -44449,7 +44449,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CAT",
@@ -44578,7 +44578,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CBOE",
@@ -44821,7 +44821,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CINF",
@@ -45556,7 +45556,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CSCO",
@@ -46851,7 +46851,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CEG",
@@ -46933,7 +46933,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": 8359000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COO",
@@ -47033,7 +47033,7 @@
       "ocf_12q_sum": 1589941000,
       "ni_12q_sum": 1260500000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CMI",
@@ -47396,7 +47396,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "D",
@@ -47499,7 +47499,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EOG",
@@ -47922,7 +47922,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GPN",
@@ -48004,7 +48004,7 @@
       "ocf_12q_sum": 4233503000,
       "ni_12q_sum": 1304693000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HIG",
@@ -48219,7 +48219,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IFF",
@@ -48319,7 +48319,7 @@
       "ocf_12q_sum": 1106751000,
       "ni_12q_sum": 116000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "JBHT",
@@ -49062,7 +49062,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LRCX",
@@ -49537,7 +49537,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LLY",
@@ -50412,7 +50412,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LOW",
@@ -50515,7 +50515,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MA",
@@ -50950,7 +50950,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MDLZ",
@@ -51265,7 +51265,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NEE",
@@ -51468,7 +51468,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PGR",
@@ -51691,7 +51691,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PLD",
@@ -51834,7 +51834,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PHM",
@@ -51969,7 +51969,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SBUX",
@@ -52592,7 +52592,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TPL",
@@ -52775,7 +52775,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "USB",
@@ -52857,7 +52857,7 @@
       "ocf_12q_sum": 30020000000,
       "ni_12q_sum": 21067000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UHS",
@@ -53026,7 +53026,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VLO",
@@ -53141,7 +53141,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VRTX",
@@ -53584,7 +53584,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WSM",
@@ -53899,7 +53899,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WDAY",
@@ -55194,7 +55194,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMAT",
@@ -55875,7 +55875,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ADP",
@@ -57176,7 +57176,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CDNS",
@@ -58265,7 +58265,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CIEN",
@@ -59566,7 +59566,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "C",
@@ -60035,7 +60035,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CMCSA",
@@ -60544,7 +60544,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CCI",
@@ -60653,7 +60653,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DRI",
@@ -60842,7 +60842,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DHI",
@@ -62149,7 +62149,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FICO",
@@ -63444,7 +63444,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GRMN",
@@ -64745,7 +64745,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IBKR",
@@ -64914,7 +64914,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "INTU",
@@ -66175,7 +66175,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "JCI",
@@ -66944,7 +66944,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MPC",
@@ -67205,7 +67205,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MRK",
@@ -67334,7 +67334,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MSFT",
@@ -67775,7 +67775,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MSCI",
@@ -68016,7 +68016,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NTRS",
@@ -68703,7 +68703,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ON",
@@ -68872,7 +68872,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PCG",
@@ -69027,7 +69027,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PNW",
@@ -69136,7 +69136,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TROW",
@@ -69985,7 +69985,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TSN",
@@ -71274,7 +71274,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VRSN",
@@ -72563,7 +72563,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WM",
@@ -72792,7 +72792,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AFL",
@@ -74093,7 +74093,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "APD",
@@ -74562,7 +74562,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AEE",
@@ -74791,7 +74791,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AON",
@@ -74952,7 +74952,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DG",
@@ -75427,7 +75427,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EXPE",
@@ -76056,7 +76056,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GIS",
@@ -76565,7 +76565,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HUM",
@@ -77094,7 +77094,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "L",
@@ -77463,7 +77463,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MET",
@@ -78110,7 +78110,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WEC",
@@ -78485,7 +78485,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AXP",
@@ -78814,7 +78814,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BAC",
@@ -80121,7 +80121,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SCHW",
@@ -80490,7 +80490,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DUK",
@@ -80659,7 +80659,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EBAY",
@@ -81948,7 +81948,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ETR",
@@ -82349,7 +82349,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FITB",
@@ -83098,7 +83098,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HCA",
@@ -83767,7 +83767,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VMC",
@@ -84248,7 +84248,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MMM",
@@ -84571,7 +84571,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AIG",
@@ -84860,7 +84860,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMGN",
@@ -85037,7 +85037,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "APP",
@@ -85394,7 +85394,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BKNG",
@@ -85691,7 +85691,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BSX",
@@ -85888,7 +85888,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CPT",
@@ -86005,7 +86005,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CARR",
@@ -86222,7 +86222,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CNP",
@@ -86385,7 +86385,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CRL",
@@ -86902,7 +86902,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CMG",
@@ -87059,7 +87059,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CI",
@@ -87176,7 +87176,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CLX",
@@ -87797,7 +87797,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CTSH",
@@ -89006,7 +89006,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DTE",
@@ -89201,7 +89201,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EIX",
@@ -89316,7 +89316,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EME",
@@ -89525,7 +89525,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EFX",
@@ -89834,7 +89834,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EXE",
@@ -90029,7 +90029,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FDS",
@@ -90238,7 +90238,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FAST",
@@ -90314,7 +90314,7 @@
       "ocf_12q_sum": 3962600000,
       "ni_12q_sum": 3865800000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FSLR",
@@ -90603,7 +90603,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HAS",
@@ -90940,7 +90940,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HSY",
@@ -92235,7 +92235,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HWM",
@@ -92344,7 +92344,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IBM",
@@ -92441,7 +92441,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IDXX",
@@ -93162,7 +93162,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ISRG",
@@ -94451,7 +94451,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "INVH",
@@ -94588,7 +94588,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IRM",
@@ -95025,7 +95025,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KLAC",
@@ -95360,7 +95360,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LYV",
@@ -95729,7 +95729,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LULU",
@@ -96010,7 +96010,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NFLX",
@@ -96939,7 +96939,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NEM",
@@ -97208,7 +97208,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NWSA",
@@ -97685,7 +97685,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NWS",
@@ -98162,7 +98162,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NSC",
@@ -98579,7 +98579,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "OKE",
@@ -98688,7 +98688,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PLTR",
@@ -99965,7 +99965,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PYPL",
@@ -100722,7 +100722,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PPL",
@@ -100851,7 +100851,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PFG",
@@ -101888,7 +101888,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PEG",
@@ -102165,7 +102165,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RF",
@@ -102274,7 +102274,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ROL",
@@ -102697,7 +102697,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SNA",
@@ -103074,7 +103074,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SO",
@@ -103291,7 +103291,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LUV",
@@ -103367,7 +103367,7 @@
       "ocf_12q_sum": 6733000000,
       "ni_12q_sum": 1768000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TXT",
@@ -103476,7 +103476,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TJX",
@@ -103905,7 +103905,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TFC",
@@ -104114,7 +104114,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UNP",
@@ -104411,7 +104411,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VTR",
@@ -105106,7 +105106,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VZ",
@@ -105363,7 +105363,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VICI",
@@ -105620,7 +105620,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WFC",
@@ -106217,7 +106217,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "XEL",
@@ -106486,7 +106486,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AOS",
@@ -106641,7 +106641,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ATO",
@@ -107076,7 +107076,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AZO",
@@ -107609,7 +107609,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AVY",
@@ -107864,7 +107864,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BALL",
@@ -108153,7 +108153,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BLK",
@@ -108576,7 +108576,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BXP",
@@ -108685,7 +108685,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CMS",
@@ -108800,7 +108800,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DVA",
@@ -109115,7 +109115,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DOV",
@@ -109718,7 +109718,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ECL",
@@ -110473,7 +110473,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EMR",
@@ -111756,7 +111756,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EVRG",
@@ -111979,7 +111979,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DOC",
@@ -112402,7 +112402,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HBAN",
@@ -113671,7 +113671,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ITW",
@@ -114026,7 +114026,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ICE",
@@ -114829,7 +114829,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KEY",
@@ -115044,7 +115044,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LDOS",
@@ -115339,7 +115339,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MAS",
@@ -115474,7 +115474,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MS",
@@ -115749,7 +115749,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NXPI",
@@ -116672,7 +116672,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ODFL",
@@ -116835,7 +116835,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PPG",
@@ -117050,7 +117050,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "QCOM",
@@ -118345,7 +118345,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "O",
@@ -118466,7 +118466,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "REG",
@@ -118669,7 +118669,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SBAC",
@@ -119044,7 +119044,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TXN",
@@ -119453,7 +119453,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TMO",
@@ -120608,7 +120608,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UPS",
@@ -120723,7 +120723,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WELL",
@@ -121078,7 +121078,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WTW",
@@ -121533,7 +121533,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMD",
@@ -122828,7 +122828,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BR",
@@ -123763,7 +123763,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GLW",
@@ -123926,7 +123926,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COST",
@@ -125221,7 +125221,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FANG",
@@ -125450,7 +125450,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FTV",
@@ -125779,7 +125779,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GD",
@@ -126294,7 +126294,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HRL",
@@ -126889,7 +126889,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MRVL",
@@ -127832,7 +127832,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MDT",
@@ -128461,7 +128461,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MGM",
@@ -129744,7 +129744,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "OTIS",
@@ -130047,7 +130047,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ROP",
@@ -130596,7 +130596,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ABT",
@@ -130831,7 +130831,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AIZ",
@@ -131126,7 +131126,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BE",
@@ -131489,7 +131489,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AVGO",
@@ -132412,7 +132412,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CB",
@@ -132901,7 +132901,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DD",
@@ -133210,7 +133210,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FERG",
@@ -134493,7 +134493,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LIN",
@@ -135056,7 +135056,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "STE",
@@ -135339,7 +135339,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "V",
@@ -136634,7 +136634,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WAB",
@@ -137595,7 +137595,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ABNB",
@@ -138865,7 +138865,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ADM",
@@ -139046,7 +139046,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "XYZ",
@@ -139896,7 +139896,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COR",
@@ -140819,7 +140819,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FIX",
@@ -141046,7 +141046,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ED",
@@ -141169,7 +141169,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DECK",
@@ -141432,7 +141432,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DVN",
@@ -141535,7 +141535,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DLR",
@@ -141678,7 +141678,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DLTR",
@@ -142201,7 +142201,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "XOM",
@@ -142289,7 +142289,7 @@
       "ocf_12q_sum": 140898000000,
       "ni_12q_sum": 118486000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FDXF",
@@ -142358,7 +142358,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": null,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FIS",
@@ -142567,7 +142567,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "F",
@@ -142937,7 +142937,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FTNT",
@@ -143900,7 +143900,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FCX",
@@ -144030,7 +144030,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IT",
@@ -144691,7 +144691,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GEHC",
@@ -144894,7 +144894,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GEV",
@@ -145143,7 +145143,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GS",
@@ -145646,7 +145646,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HSIC",
@@ -145809,7 +145809,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IEX",
@@ -145918,7 +145918,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "INTC",
@@ -146147,7 +146147,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IVZ",
@@ -146410,7 +146410,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LMT",
@@ -147193,7 +147193,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MTB",
@@ -147403,7 +147403,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MKC",
@@ -147804,7 +147804,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NOC",
@@ -148067,7 +148067,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "OXY",
@@ -148196,7 +148196,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ORCL",
@@ -148531,7 +148531,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PANW",
@@ -149826,7 +149826,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PM",
@@ -149941,7 +149941,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PNC",
@@ -150044,7 +150044,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PRU",
@@ -150467,7 +150467,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RJF",
@@ -151762,7 +151762,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SPGI",
@@ -151965,7 +151965,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NOW",
@@ -153228,7 +153228,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SWKS",
@@ -154177,7 +154177,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SJM",
@@ -154640,7 +154640,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SW",
@@ -155203,7 +155203,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SOLV",
@@ -155313,7 +155313,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TPR",
@@ -156420,7 +156420,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TKO",
@@ -156710,7 +156710,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TYL",
@@ -157651,7 +157651,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VRT",
@@ -158041,7 +158041,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VTRS",
@@ -158110,7 +158110,7 @@
       "ocf_12q_sum": null,
       "ni_12q_sum": null,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WRB",
@@ -158198,7 +158198,7 @@
       "ocf_12q_sum": 3880021000,
       "ni_12q_sum": 4907407000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WAT",
@@ -158348,7 +158348,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WYNN",
@@ -158430,7 +158430,7 @@
       "ocf_12q_sum": 949179000,
       "ni_12q_sum": 730087000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ADBE",
@@ -159725,7 +159725,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GOOGL",
@@ -161014,7 +161014,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GOOG",
@@ -162303,7 +162303,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AEP",
@@ -162518,7 +162518,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CSGP",
@@ -162653,7 +162653,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FOXA",
@@ -162970,7 +162970,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FOX",
@@ -163287,7 +163287,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HST",
@@ -163510,7 +163510,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MCO",
@@ -164185,7 +164185,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NDSN",
@@ -165114,7 +165114,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "OMC",
@@ -165483,7 +165483,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PSX",
@@ -165724,7 +165724,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HOOD",
@@ -167013,7 +167013,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TRV",
@@ -167642,7 +167642,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UBER",
@@ -168919,7 +168919,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "UAL",
@@ -169182,7 +169182,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DIS",
@@ -170465,7 +170465,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ZBH",
@@ -170774,7 +170774,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "A",
@@ -171943,7 +171943,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ALLE",
@@ -172092,7 +172092,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ARES",
@@ -172441,7 +172441,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BRK-B",
@@ -173330,7 +173330,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HLT",
@@ -173999,7 +173999,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KKR",
@@ -174268,7 +174268,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LII",
@@ -174577,7 +174577,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "META",
@@ -175854,7 +175854,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MTD",
@@ -176483,7 +176483,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NTAP",
@@ -177312,7 +177312,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RL",
@@ -177793,7 +177793,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RCL",
@@ -179088,7 +179088,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GWW",
@@ -179377,7 +179377,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WMT",
@@ -180314,7 +180314,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ACGL",
@@ -180735,7 +180735,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CME",
@@ -181170,7 +181170,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GEN",
@@ -181399,7 +181399,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IQV",
@@ -181616,7 +181616,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MRSH",
@@ -182005,7 +182005,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NDAQ",
@@ -182446,7 +182446,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "Q",
@@ -182703,7 +182703,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "REGN",
@@ -183998,7 +183998,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SN",
@@ -185135,7 +185135,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TDY",
@@ -185444,7 +185444,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "APTV",
@@ -185553,7 +185553,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BDX",
@@ -186190,7 +186190,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BF-B",
@@ -186278,7 +186278,7 @@
       "ocf_12q_sum": 1300600000,
       "ni_12q_sum": 2639000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CNC",
@@ -186513,7 +186513,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CVX",
@@ -187242,7 +187242,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CTAS",
@@ -187477,7 +187477,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DE",
@@ -188514,7 +188514,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DPZ",
@@ -188863,7 +188863,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ERIE",
@@ -189120,7 +189120,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FE",
@@ -189249,7 +189249,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FLEX",
@@ -189404,7 +189404,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GNRC",
@@ -190179,7 +190179,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GPC",
@@ -190255,7 +190255,7 @@
       "ocf_12q_sum": 1861263000,
       "ni_12q_sum": 3086652000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HAL",
@@ -190464,7 +190464,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HONA",
@@ -190587,7 +190587,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HPQ",
@@ -191142,7 +191142,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HII",
@@ -191639,7 +191639,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "INCY",
@@ -192796,7 +192796,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IP",
@@ -192872,7 +192872,7 @@
       "ocf_12q_sum": 6099000000,
       "ni_12q_sum": -4355000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "JBL",
@@ -194167,7 +194167,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "JPM",
@@ -194416,7 +194416,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KHC",
@@ -194492,7 +194492,7 @@
       "ocf_12q_sum": 4349000000,
       "ni_12q_sum": -7904000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LITE",
@@ -195121,7 +195121,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MAR",
@@ -196162,7 +196162,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MCK",
@@ -196371,7 +196371,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MPWR",
@@ -196960,7 +196960,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NCLH",
@@ -197042,7 +197042,7 @@
       "ocf_12q_sum": 3132347000,
       "ni_12q_sum": 2156060000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NRG",
@@ -197491,7 +197491,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NVR",
@@ -197608,7 +197608,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PCAR",
@@ -197911,7 +197911,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PNR",
@@ -198186,7 +198186,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PWR",
@@ -198301,7 +198301,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RMD",
@@ -199194,7 +199194,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SHW",
@@ -199583,7 +199583,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TSCO",
@@ -199778,7 +199778,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TT",
@@ -199921,7 +199921,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VST",
@@ -200118,7 +200118,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "WDC",
@@ -201419,7 +201419,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CL",
@@ -201856,7 +201856,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CRWD",
@@ -203133,7 +203133,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EXPD",
@@ -203236,7 +203236,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "IR",
@@ -203405,7 +203405,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "JNJ",
@@ -203528,7 +203528,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KMB",
@@ -203831,7 +203831,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PEP",
@@ -204658,7 +204658,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "STT",
@@ -205033,7 +205033,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TTWO",
@@ -205576,7 +205576,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VEEV",
@@ -206277,7 +206277,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VLTO",
@@ -206914,7 +206914,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ZBRA",
@@ -207157,7 +207157,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "APO",
@@ -207486,7 +207486,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DASH",
@@ -208763,7 +208763,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "P",
@@ -210040,7 +210040,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "GE",
@@ -210375,7 +210375,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KEYS",
@@ -211652,7 +211652,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PG",
@@ -212941,7 +212941,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ROST",
@@ -213122,7 +213122,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SLB",
@@ -213325,7 +213325,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SNPS",
@@ -214200,7 +214200,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TSLA",
@@ -214423,7 +214423,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "STZ",
@@ -214786,7 +214786,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DDOG",
@@ -216063,7 +216063,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DELL",
@@ -217358,7 +217358,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RDDT",
@@ -218647,7 +218647,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ROIV",
@@ -219924,7 +219924,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TWLO",
@@ -220867,7 +220867,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AMCR",
@@ -221304,7 +221304,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AJG",
@@ -221833,7 +221833,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BRO",
@@ -222022,7 +222022,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CHRW",
@@ -222171,7 +222171,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CAH",
@@ -222554,7 +222554,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CFG",
@@ -222903,7 +222903,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PODD",
@@ -223170,7 +223170,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MSI",
@@ -224471,7 +224471,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SYK",
@@ -224926,7 +224926,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SMCI",
@@ -225841,7 +225841,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TER",
@@ -226384,7 +226384,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "VYLR",
@@ -226899,7 +226899,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ZTS",
@@ -227074,7 +227074,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ABBV",
@@ -227277,7 +227277,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "APH",
@@ -227724,7 +227724,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ANET",
@@ -229013,7 +229013,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BBY",
@@ -229222,7 +229222,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CVNA",
@@ -230505,7 +230505,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CHTR",
@@ -230666,7 +230666,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CHD",
@@ -231203,7 +231203,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KO",
@@ -231718,7 +231718,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CPAY",
@@ -232033,7 +232033,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EL",
@@ -232962,7 +232962,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HUBB",
@@ -233077,7 +233077,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LH",
@@ -233600,7 +233600,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NUE",
@@ -234003,7 +234003,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ORLY",
@@ -234686,7 +234686,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RKT",
@@ -235129,7 +235129,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "RTX",
@@ -235378,7 +235378,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "SYY",
@@ -236339,7 +236339,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DHR",
@@ -236980,7 +236980,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "EW",
@@ -237563,7 +237563,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BEN",
@@ -238212,7 +238212,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "HON",
@@ -238427,7 +238427,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "STX",
@@ -239716,7 +239716,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "YUM",
@@ -240263,7 +240263,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "CBRE",
@@ -240426,7 +240426,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "DOW",
@@ -240669,7 +240669,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LHX",
@@ -240844,7 +240844,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MLM",
@@ -241139,7 +241139,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MNST",
@@ -241242,7 +241242,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "OKTA",
@@ -242531,7 +242531,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PFE",
@@ -242613,7 +242613,7 @@
       "ocf_12q_sum": 29217000000,
       "ni_12q_sum": 28208000000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "PSA",
@@ -242782,7 +242782,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AXON",
@@ -243277,7 +243277,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "TGT",
@@ -243626,7 +243626,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "AME",
@@ -244055,7 +244055,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "FISV",
@@ -244198,7 +244198,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "KDP",
@@ -244351,7 +244351,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ULTA",
@@ -244652,7 +244652,7 @@
           "counted_as_sell": true
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "BAX",
@@ -244787,7 +244787,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "LYB",
@@ -245182,7 +245182,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "MRNA",
@@ -246311,7 +246311,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NKE",
@@ -246486,7 +246486,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "NVDA",
@@ -247253,7 +247253,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "ALGN",
@@ -247353,7 +247353,7 @@
       "ocf_12q_sum": 1008231000,
       "ni_12q_sum": 1269294000,
       "recent_transactions": [],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "ticker": "COIN",
@@ -247782,7 +247782,7 @@
           "counted_as_sell": false
         }
       ],
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     }
   ],
   "universe_changes": {
